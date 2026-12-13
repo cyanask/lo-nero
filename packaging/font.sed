@@ -1,0 +1,1 @@
+s|<value>思源黑体;Source Han Sans SC;思源黑体 CN;Source Han Sans CN;Noto Sans SC;Noto Sans CJK SC;微软雅黑;Microsoft Yahei;新宋体;NSimSun;宋体;SimSun;萍方-简;PingFang SC;华文细黑;STXihei;Segoe UI;Tahoma;San Francisco;Lucida Grande;Sans Serif</value>|<value>PingFang SC;苹方-简;Hiragino Sans GB;Source Han Sans SC;Noto Sans CJK SC;Microsoft YaHei;STHeiti;Lucida Grande;Sans Serif</value>|g

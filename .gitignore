@@ -1,0 +1,9 @@
+.DS_Store
+*.dmg
+*.dylib*
+/out/
+/inputs/
+*.log
+*.app/
+*.pyc
+__pycache__/

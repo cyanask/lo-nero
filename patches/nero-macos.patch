@@ -1,0 +1,94 @@
+--- a/sal/osl/unx/system.cxx
++++ b/sal/osl/unx/system.cxx
+@@ -24,6 +24,8 @@
+ #if defined(MACOSX)
+ 
+ #include <config_features.h>
++#include <sys/stat.h>
++#include <cstring>
+ 
+ #include <premac.h>
+ #include <Foundation/Foundation.h>
+@@ -59,6 +61,33 @@
+ 
+   char *unprocessedPath = path;
+ 
++  // ImageTree probes a cache file for each requested icon. A successful
++  // lstat proves the kernel can already traverse all of its parents. A
++  // Finder alias used as a directory yields ENOTDIR, not ENOENT. Keep
++  // the normal resolver for those paths, links, and ambiguous errors.
++  if (path[0] == '/' && (std::strstr(path, "/LibreOffice-Nero/UI/Resources/")
++                         || std::strstr(path, "/cache/")))
++  {
++      const int savedErrno = errno;
++      struct stat st;
++      if (::lstat(path, &st) == 0)
++      {
++          errno = savedErrno;
++          if (S_ISDIR(st.st_mode))
++              return 0;
++          // A real file can itself be an alias. Still resolve the leaf.
++          if (S_ISREG(st.st_mode))
++              unprocessedPath = std::strrchr(path, '/') + 1;
++      }
++      else
++      {
++          const int error = errno;
++          errno = savedErrno;
++          if (error == ENOENT)
++              return 0;
++      }
++  }
++
+   if ( *unprocessedPath == '/' )
+       unprocessedPath++;
+ 
+--- a/sal/osl/unx/file.cxx
++++ b/sal/osl/unx/file.cxx
+@@ -122,7 +122,8 @@
+     rtl_String*  m_memstreambuf; /*< used for in-memory streams */
+ #endif
+ 
+-    explicit FileHandle_Impl(int fd, Kind kind = KIND_FD, OString path = "<anon>"_ostr);
++    explicit FileHandle_Impl(int fd, Kind kind = KIND_FD, OString path = "<anon>"_ostr,
++                             size_t readBufferLimit = size_t(-1));
+     ~FileHandle_Impl();
+ 
+     static size_t getpagesize();
+@@ -195,7 +196,7 @@
+     (void) pthread_mutex_unlock(m_mutex);
+ }
+ 
+-FileHandle_Impl::FileHandle_Impl(int fd, enum Kind kind, OString path)
++FileHandle_Impl::FileHandle_Impl(int fd, enum Kind kind, OString path, size_t readBufferLimit)
+     : m_strFilePath(std::move(path)),
+       m_fd      (fd),
+       m_kind    (kind),
+@@ -214,7 +215,7 @@
+         size_t const pagesize = getpagesize();
+         if (pagesize != size_t(-1))
+         {
+-            m_bufsiz = pagesize;
++            m_bufsiz = std::min(pagesize, readBufferLimit);
+             m_buffer = static_cast<sal_uInt8 *>(calloc(1, m_bufsiz));
+         }
+     }
+@@ -1280,7 +1281,17 @@
+     }
+ 
+     /* allocate memory for impl structure */
+-    FileHandle_Impl *pImpl = new FileHandle_Impl(fd, FileHandle_Impl::KIND_FD, filePath);
++    size_t readBufferLimit = size_t(-1);
++#ifdef MACOSX
++    // Avoid allocating a full 16 KiB Apple Silicon page for an icon
++    // existence check. Never change buffering of a writable stream.
++    if ((flags & O_ACCMODE) == O_RDONLY && aFileStat.st_size > 0
++        && aFileStat.st_size <= 4096 && filePath.endsWith(".png")
++        && filePath.indexOf("/cache/") != -1)
++        readBufferLimit = 4096;
++#endif
++    FileHandle_Impl *pImpl = new FileHandle_Impl(fd, FileHandle_Impl::KIND_FD, filePath,
++                                                readBufferLimit);
+     if (flags & O_RDWR)
+         pImpl->m_state |= State::Writeable;
+ 

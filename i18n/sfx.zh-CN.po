@@ -1,0 +1,4163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?"
+"product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
+"PO-Revision-Date: 2026-07-23 16:31+0000\n"
+"Last-Translator: Ming Hua <plateauwolf@qq.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://"
+"translations.documentfoundation.org/projects/libo_ui-master/sfx2messages/"
+"zh_Hans/>\n"
+"Language: zh-CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Accelerator-Marker: ~\n"
+"X-Generator: Weblate 2026.6.1\n"
+"X-POOTLE-MTIME: 1564943379.000000\n"
+
+msgctxt "RID_CNT_STR_WAITING"
+msgid "The templates are being initialized for first-time usage."
+msgstr "正在初始化首次使用的模板。"
+
+msgctxt "RID_HELP_ONSTARTUP_TEXT"
+msgid "~Display %PRODUCTNAME %MODULENAME Help at Startup"
+msgstr "启动时显示 %PRODUCTNAME %MODULENAME 帮助(~D)"
+
+msgctxt "RID_SECURITY_WARNING_TITLE"
+msgid "Security Warning"
+msgstr "安全警告"
+
+msgctxt "RID_STR_HELP"
+msgid "Help"
+msgstr "帮助"
+
+msgctxt "RID_STR_HLPFILENOTEXIST"
+msgid "The help file for this topic is not installed."
+msgstr "没有安装有关这个主题的帮助文件。"
+
+msgctxt "RID_SVXSTR_EDITGRFLINK"
+msgid "Link Image"
+msgstr "链接图像"
+
+msgctxt "RID_SVXSTR_END_REDLINING_WARNING"
+msgid ""
+"This action will exit the change recording mode.\n"
+"No information about changes will be recorded from now on.\n"
+"\n"
+"Exit change recording mode?\n"
+"\n"
+msgstr ""
+"该操作将退出记录修改模式。\n"
+"从此以后将不再记录任何有关修改的信息。\n"
+"\n"
+"确认退出记录修改模式？\n"
+"\n"
+
+msgctxt "RID_SVXSTR_FILELINK"
+msgid "Document"
+msgstr "文档"
+
+msgctxt "RID_SVXSTR_GPG_ENCRYPT_FAILURE"
+msgid ""
+"OpenPGP key not trusted, damaged, or encryption failure. Please try again."
+msgstr "OpenPGP 密钥不受信任、损毁、或是加密失败。请重试。"
+
+msgctxt "RID_SVXSTR_GRAPHICLINK"
+msgid "Image"
+msgstr "图像"
+
+msgctxt "RID_SVXSTR_GRFILTER_FILTERERROR"
+msgid "Image filter not found"
+msgstr "图像筛选器未找到"
+
+msgctxt "RID_SVXSTR_GRFILTER_FORMATERROR"
+msgid "Unknown image format"
+msgstr "未知的图像格式"
+
+msgctxt "RID_SVXSTR_GRFILTER_IOERROR"
+msgid "Image file cannot be read"
+msgstr "图像文件无法读取"
+
+msgctxt "RID_SVXSTR_GRFILTER_OPENERROR"
+msgid "Image file cannot be opened"
+msgstr "图像文件无法打开"
+
+msgctxt "RID_SVXSTR_GRFILTER_VERSIONERROR"
+msgid "This version of the image file is not supported"
+msgstr "不支持该版本的图像文件格式"
+
+msgctxt "RID_SVXSTR_INCORRECT_PASSWORD"
+msgid "Incorrect password"
+msgstr "密码错误"
+
+msgctxt "RID_SVXSTR_TXTFILTER_FILTERERROR"
+msgid "This is not a text document"
+msgstr "这不是文本文档"
+
+msgctxt "RID_SVXSTR_XMLSEC_QUERY_LOSINGSCRIPTINGSIGNATURE"
+msgid ""
+"Saving with password will remove all existing scripting signatures, and "
+"(depending on macro security settings) macros in the document may no longer "
+"be runnable.\n"
+"Do you want to continue saving the document with password?"
+msgstr ""
+"带密码保存会移除全部现有的脚本签名，且文档中的宏可能会无法运行 (取决于宏安全"
+"性设置)。\n"
+"是否要继续带密码保存文档？"
+
+msgctxt "RID_SVXSTR_XMLSEC_QUERY_LOSINGSIGNATURE"
+msgid ""
+"Saving will remove all existing signatures.\n"
+"Do you want to continue saving the document?"
+msgstr ""
+"保存文档将会移除所有已经存在的签名。\n"
+"是否要继续保存文档？"
+
+msgctxt "RID_SVXSTR_XMLSEC_QUERY_SAVEBEFORESIGN"
+msgid ""
+"The document has to be saved before it can be signed.\n"
+"Do you want to save the document?"
+msgstr ""
+"文档必须保存后才能签名。\n"
+"是否要保存此文档？"
+
+msgctxt "RID_XMLSEC_DOCUMENTSIGNED"
+msgid " (Signed)"
+msgstr " (已签名)"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Checked by"
+msgstr "检查者"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Client"
+msgstr "客户端"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Date"
+msgstr "日期"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Date completed"
+msgstr "完成日期"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "DateTime"
+msgstr "日期与时间"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Department"
+msgstr "部门"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Destinations"
+msgstr "目标"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Disposition"
+msgstr "处置"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Division"
+msgstr "科室"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Document number"
+msgstr "文档编号"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Duration"
+msgstr "持续时间"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Editor"
+msgstr "编辑器"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Email"
+msgstr "电子邮件"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Forward to"
+msgstr "转发至"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Group"
+msgstr "群组"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Info"
+msgstr "信息"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Language"
+msgstr "语言"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Mailstop"
+msgstr "邮寄点"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Matter"
+msgstr "事由"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Number"
+msgstr "数字"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Office"
+msgstr "办公室"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Owner"
+msgstr "所有者"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Project"
+msgstr "项目"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Publisher"
+msgstr "发布者"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Purpose"
+msgstr "目的"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Received from"
+msgstr "接收自"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Recorded by"
+msgstr "记录者"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Recorded date"
+msgstr "记录日期"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Reference"
+msgstr "引用"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Source"
+msgstr "来源"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Status"
+msgstr "状态"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Telephone number"
+msgstr "电话号码"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Text"
+msgstr "文本"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Typist"
+msgstr "录入员"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "SFX_CB_PROPERTY_STRINGARRAY"
+msgid "Yes or no"
+msgstr "是或否"
+
+msgctxt "SFX_ST_DURATION_FORMAT"
+msgid " Y: %1 M: %2 D: %3 H: %4 M: %5 S: %6"
+msgstr " Y: %1 M: %2 D: %3 H: %4 M: %5 S: %6"
+
+msgctxt "STR_ACTION_EXPORT"
+msgid "E~xport"
+msgstr "导出(~X)"
+
+msgctxt "STR_ACTION_EXTENSIONS"
+msgid "E~xtensions"
+msgstr "扩展(~X)"
+
+msgctxt "STR_ACTION_IMPORT"
+msgid "~Import"
+msgstr "导入(~I)"
+
+msgctxt "STR_ACTION_MOVE"
+msgid "~Move"
+msgstr "移动(~M)"
+
+msgctxt "STR_ACTION_RESET_ALL_DEFAULT_TEMPLATES"
+msgid "Reset All De~fault Templates"
+msgstr "重置全部默认模板(~F)"
+
+msgctxt "STR_ACTION_RESET_CALC_TEMPLATE"
+msgid "Reset De~fault Spreadsheet"
+msgstr "重置默认电子表格(~F)"
+
+msgctxt "STR_ACTION_RESET_DRAW_TEMPLATE"
+msgid "Reset De~fault Drawing"
+msgstr "重置默认绘图(~F)"
+
+msgctxt "STR_ACTION_RESET_IMPRESS_TEMPLATE"
+msgid "Reset De~fault Presentation"
+msgstr "重置默认演示文稿(~F)"
+
+msgctxt "STR_ACTION_RESET_WRITER_TEMPLATE"
+msgid "Reset De~fault Text Document"
+msgstr "重置默认文本文档(~F)"
+
+msgctxt "STR_ANY_VALUE_FALSE"
+msgid "False"
+msgstr "False"
+
+msgctxt "STR_ANY_VALUE_NULL"
+msgid "Null"
+msgstr "Null"
+
+msgctxt "STR_ANY_VALUE_TRUE"
+msgid "True"
+msgstr "True"
+
+msgctxt "STR_AUTOCORR_LEADTRAIL"
+msgid "Autocorrection has removed a leading or trailing character."
+msgstr "自动更正功能已从句首或句尾处删除一个字符。"
+
+msgctxt "STR_AUTOMATICVERSION"
+msgid "Automatically saved version"
+msgstr "自动保存的版本"
+
+msgctxt "STR_BLUETOOTH_ERROR_MACOS"
+msgid "Failed to open %TOOL."
+msgstr "打开 %TOOL 失败。"
+
+msgctxt "STR_BLUETOOTH_PACKAGE_ERROR"
+msgid ""
+"The Bluetooth transfer tool '%TOOL' could not be found on the system.\n"
+"Please install the '%PKG' package for your distribution."
+msgstr ""
+"无法在系统中找到蓝牙传输工具「%TOOL」。\n"
+"请安装您的发行版适用的「%PKG」软件包。"
+
+msgctxt "STR_BLUETOOTH_SEND_ERROR"
+msgid "Sending document via Bluetooth failed."
+msgstr "用蓝牙发送文档失败。"
+
+msgctxt "STR_BYTES"
+msgid "Bytes"
+msgstr "字节"
+
+msgctxt "STR_CANCEL_RECORDING"
+msgid "Cancel Recording"
+msgstr "取消录制"
+
+msgctxt "STR_CANT_CLOSE"
+msgid ""
+"The document cannot be closed because a\n"
+" print job is being carried out."
+msgstr ""
+"目前无法关闭这个文件，\n"
+"因为正在执行一个打印任务。"
+
+msgctxt "STR_CATEGORY_DELETE"
+msgid "~Delete Category"
+msgstr "删除类别(~D)"
+
+msgctxt "STR_CATEGORY_NEW"
+msgid "~New Category"
+msgstr "新增类别(~N)"
+
+msgctxt "STR_CATEGORY_RENAME"
+msgid "Ren~ame Category"
+msgstr "重命名类别(~A)"
+
+msgctxt "STR_CHANGEOPTIONS"
+msgid "Change options"
+msgstr "更改选项"
+
+msgctxt "STR_CHARTS_ENTRY"
+msgid "Charts"
+msgstr "图表"
+
+msgctxt "STR_CHECKOUT"
+msgid "Check Out"
+msgstr "检出"
+
+msgctxt "STR_CLASSIFIED_DOCUMENT"
+msgid "The classification label of this document is %1."
+msgstr "此文档的保密级别标签是 %1。"
+
+msgctxt "STR_CLASSIFIED_EXPORT_CONTROL"
+msgid "Export Control:"
+msgstr "导出控制:"
+
+msgctxt "STR_CLASSIFIED_INTELLECTUAL_PROPERTY"
+msgid "Level"
+msgstr "级别"
+
+msgctxt "STR_CLASSIFIED_NATIONAL_SECURITY"
+msgid "National Security:"
+msgstr "国家安全:"
+
+msgctxt "STR_CLASS_UNKNOWN"
+msgid "Unknown"
+msgstr "Unknown"
+
+msgctxt "STR_CLEAR_ALL_CHAR"
+msgid "Clear All"
+msgstr "全部清除"
+
+msgctxt "STR_CLEAR_CHAR"
+msgid "Remove"
+msgstr "移除"
+
+msgctxt "STR_CLICKHYPERLINK"
+msgid "Click to open hyperlink: %{link}"
+msgstr "点击以打开超链接：%{link}"
+
+msgctxt "STR_CLOSEDOC"
+msgid "~Close"
+msgstr "关闭(~C)"
+
+msgctxt "STR_CONTAINS_MACROS"
+msgid ""
+"Macros in this document are disabled due to the Macro Security settings."
+msgstr "按照「宏安全性」设置，本文档中的宏已被禁用。"
+
+msgctxt "STR_CREATE_ERROR"
+msgid "Cannot create category: $1"
+msgstr "无法创建类别: $1"
+
+msgctxt "STR_CREDITS_BUTTON"
+msgid "~Credits"
+msgstr "贡献者名单(~C)"
+
+msgctxt "STR_CTRLCLICKHYPERLINK"
+msgid "%{key}-click to open hyperlink: %{link}"
+msgstr "%{key}-点击以打开超链接：%{link}"
+
+msgctxt "STR_DANGEROUS_TO_OPEN"
+msgid ""
+"It might be dangerous to open \"$(ARG1)\".\n"
+"Do you really want to open it?"
+msgstr ""
+"打开 \"$(ARG1)\" 可能会带来风险。\n"
+"您确定要打开它吗？"
+
+msgctxt "STR_DDE_ERROR"
+msgid "DDE link to %1 for %2 area %3 are not available."
+msgstr "指向 %1 (针对 %2，区域 %3) 的DDE链接不可用。"
+
+msgctxt "STR_DEFAULT_TEMPLATE"
+msgid "Set as De~fault"
+msgstr "设为默认模板(~F)"
+
+msgctxt "STR_DELETE_STYLE"
+msgid "Styles in use: "
+msgstr "使用中的样式: "
+
+msgctxt "STR_DELETE_STYLE_USED"
+msgid ""
+"One or more of the selected styles is in use in this document.\n"
+"If you will delete it, text or objects using these styles will revert to the "
+"parent style.\n"
+"Do you still wish to delete these styles?\n"
+msgstr ""
+"此文档正在使用一个或多个选中的样式。\n"
+"如果你删除该样式，使用它的文本或对象将会退回使用上一级样式。\n"
+"你是否仍要删除这些样式？\n"
+
+msgctxt "STR_DELETE_TEMPLATE"
+msgid "~Delete"
+msgstr "删除(~D)"
+
+msgctxt "STR_DOCUMENT"
+msgid "Document"
+msgstr "文本文档"
+
+msgctxt "STR_DOCUMENT_ENTRY"
+msgid "Document"
+msgstr "文档"
+
+msgctxt "STR_DOC_CLASSIFICATION_TOO_LOW"
+msgid "This document has a lower classification level than the clipboard."
+msgstr "此文档的保密级别低于剪贴板中内容的保密级别。"
+
+msgctxt "STR_DONATE_BUTTON"
+msgid "Donate"
+msgstr "捐赠"
+
+msgctxt "STR_DONATE_TEXT"
+msgid "Support the development of %PRODUCTNAME."
+msgstr "支持 %PRODUCTNAME 的开发工作。"
+
+msgctxt "STR_DRAWING"
+msgid "Drawing"
+msgstr "绘图"
+
+msgctxt "STR_EDIT_TEMPLATE"
+msgid "~Edit"
+msgstr "编辑(~E)"
+
+msgctxt "STR_EMBEDDED_OBJECTS_ENTRY"
+msgid "Embedded Objects"
+msgstr "嵌入对象"
+
+msgctxt "STR_EMBEDDED_TITLE"
+msgid " (Embedded document)"
+msgstr " (内嵌文档)"
+
+msgctxt "STR_ERROR_NOMATCHINGDEFUALTCERT"
+msgid ""
+"Couldn't find a matching signing key. The document won't be signed.\n"
+"Please update the signing key in Options."
+msgstr ""
+"找不到匹配的签名密钥。无法给此文档签名。\n"
+"请在「选项」中更新签名密钥。"
+
+msgctxt "STR_ERROR_PRINTER_BUSY"
+msgid "Printer busy"
+msgstr "打印机忙碌"
+
+msgctxt "STR_ERROR_SAVEAS"
+msgid "Cannot save template: $1"
+msgstr "无法保存模板: $1"
+
+msgctxt "STR_ERROR_SEND_MAIL"
+msgid ""
+"An error occurred in sending the message. Possible errors could be a missing "
+"user account or a defective setup.\n"
+"Please check the %PRODUCTNAME settings or your email program settings."
+msgstr ""
+"发送邮件时发生错误。可能是由于缺少用户帐户或配置问题。\n"
+"请您检查 %PRODUCTNAME 的设置或者您的电子邮件程序的设置。"
+
+msgctxt "STR_ERROR_SEND_MAIL_CODE"
+msgid ""
+"An error occurred in sending the message. Possible errors could be a missing "
+"user account or a defective setup.\n"
+"\n"
+"Error code is $1"
+msgstr ""
+"发送信息时出错。可能是因为缺少用户账号或配置错误。\n"
+"\n"
+"错误代码为 $1"
+
+msgctxt "STR_ERROR_SEND_MAIL_HEADER"
+msgid "Error sending mail"
+msgstr "邮件发送出现错误"
+
+msgctxt "STR_ERROR_WRONG_CONFIRM"
+msgid "Faulty password confirmation"
+msgstr "密码确认错误"
+
+msgctxt "STR_ERRUNOEVENTBINDUNG"
+msgid ""
+"An appropriate component method %1\n"
+"could not be found.\n"
+"\n"
+"Check spelling of method name."
+msgstr ""
+"找不到合适的\n"
+"组件方法 %1。\n"
+"\n"
+"请检查方法名称的拼写是否正确。"
+
+msgctxt "STR_EVENTS"
+msgid "Show Events"
+msgstr "显示事件"
+
+msgctxt "STR_EXPORTBUTTON"
+msgid "Export"
+msgstr "导出"
+
+msgctxt "STR_FILTER_CONSULT_SERVICE"
+msgid ""
+"The selected filter $(FILTER) is not included in your edition.\n"
+"You can find information about orders on our homepage."
+msgstr ""
+"这个版本还没有提供您所选择的转换器 $(FILTER)。\n"
+"您参阅我们公司的网页提供定购软件的信息。"
+
+msgctxt "STR_FILTER_NOT_INSTALLED"
+msgid ""
+"The selected filter $(FILTER) has not been installed.\n"
+"Would you like to do this now?"
+msgstr ""
+"选中的筛选器 $(FILTER) 尚未安装。\n"
+"是否想要现在安装？"
+
+msgctxt "STR_FONT_TABPAGE"
+msgid "Font"
+msgstr "字体"
+
+msgctxt "STR_FRAMES_ENTRY"
+msgid "Frames"
+msgstr "框架"
+
+msgctxt "STR_GB"
+msgid "GB"
+msgstr "GB"
+
+msgctxt "STR_GET_INVOLVED_BUTTON"
+msgid "Get involved"
+msgstr "参与"
+
+msgctxt "STR_GET_INVOLVED_TEXT"
+msgid "Help us make %PRODUCTNAME even better!"
+msgstr "帮我们把 %PRODUCTNAME 做得更好！"
+
+msgctxt "STR_GID_APPLICATION"
+msgid "Application"
+msgstr "应用程序"
+
+msgctxt "STR_GID_CHART"
+msgid "Chart"
+msgstr "图表"
+
+msgctxt "STR_GID_CONNECTOR"
+msgid "Connector"
+msgstr "连接符"
+
+msgctxt "STR_GID_CONTROLS"
+msgid "Controls"
+msgstr "控件"
+
+msgctxt "STR_GID_DATA"
+msgid "Data"
+msgstr "数据"
+
+msgctxt "STR_GID_DOCUMENT"
+msgid "Documents"
+msgstr "文档"
+
+msgctxt "STR_GID_DRAWING"
+msgid "Drawing"
+msgstr "绘图"
+
+msgctxt "STR_GID_EDIT"
+msgid "Edit"
+msgstr "编辑"
+
+msgctxt "STR_GID_ENUMERATION"
+msgid "Numbering"
+msgstr "编号"
+
+msgctxt "STR_GID_EXPLORER"
+msgid "Explorer"
+msgstr "文件管理器"
+
+msgctxt "STR_GID_FORMAT"
+msgid "Format"
+msgstr "格式"
+
+msgctxt "STR_GID_FRAME"
+msgid "Frame"
+msgstr "框架"
+
+msgctxt "STR_GID_GRAPHIC"
+msgid "Image"
+msgstr "图像"
+
+msgctxt "STR_GID_IMAGE"
+msgid "Image"
+msgstr "图像"
+
+msgctxt "STR_GID_INSERT"
+msgid "Insert"
+msgstr "插入"
+
+msgctxt "STR_GID_INTERN"
+msgid "Internal"
+msgstr "内部"
+
+msgctxt "STR_GID_MACRO"
+msgid "BASIC"
+msgstr "BASIC"
+
+msgctxt "STR_GID_MATH"
+msgid "Math"
+msgstr "Math"
+
+msgctxt "STR_GID_MODIFY"
+msgid "Modify"
+msgstr "修改"
+
+msgctxt "STR_GID_NAVIGATOR"
+msgid "Navigate"
+msgstr "导航"
+
+msgctxt "STR_GID_OPTIONS"
+msgid "Options"
+msgstr "选项"
+
+msgctxt "STR_GID_SPECIAL"
+msgid "Special Functions"
+msgstr "特殊功能"
+
+msgctxt "STR_GID_TABLE"
+msgid "Table"
+msgstr "表格"
+
+msgctxt "STR_GID_TEMPLATE"
+msgid "Templates"
+msgstr "模板"
+
+msgctxt "STR_GID_TEXT"
+msgid "Text"
+msgstr "文本"
+
+msgctxt "STR_GID_VIEW"
+msgid "View"
+msgstr "视图"
+
+msgctxt "STR_GRAPHIC_OBJECTS_ENTRY"
+msgid "Graphic Objects"
+msgstr "图形对象"
+
+msgctxt "STR_HELP_BUTTON_ADDBOOKMARK"
+msgid "Add to Bookmarks..."
+msgstr "添加到书签..."
+
+msgctxt "STR_HELP_BUTTON_INDEX_OFF"
+msgid "Hide Navigation Pane"
+msgstr "隐藏导航面板"
+
+msgctxt "STR_HELP_BUTTON_INDEX_ON"
+msgid "Show Navigation Pane"
+msgstr "显示导航面板"
+
+msgctxt "STR_HELP_BUTTON_NEXT"
+msgid "Next Page"
+msgstr "下一页"
+
+msgctxt "STR_HELP_BUTTON_PREV"
+msgid "Previous Page"
+msgstr "上一页"
+
+msgctxt "STR_HELP_BUTTON_PRINT"
+msgid "Print..."
+msgstr "打印..."
+
+msgctxt "STR_HELP_BUTTON_SEARCHDIALOG"
+msgid "Find on this Page..."
+msgstr "在此页查找..."
+
+msgctxt "STR_HELP_BUTTON_SOURCEVIEW"
+msgid "HTML Source"
+msgstr "HTML 源文本"
+
+msgctxt "STR_HELP_BUTTON_START"
+msgid "First Page"
+msgstr "首页"
+
+msgctxt "STR_HELP_MENU_TEXT_COPY"
+msgid "~Copy"
+msgstr "复制(~C)"
+
+msgctxt "STR_HELP_MENU_TEXT_SELECTION_MODE"
+msgid "Select Text"
+msgstr "选择文字"
+
+msgctxt "STR_HELP_WINDOW_TITLE"
+msgid "%PRODUCTNAME Help"
+msgstr "%PRODUCTNAME 帮助"
+
+msgctxt "STR_HIDDENINFO_CONTAINS"
+msgid "The document contains the following potentially sensitive elements:"
+msgstr "文档中包含下列有可能涉密的元素："
+
+msgctxt "STR_HIDDENINFO_DOCVERSIONS"
+msgid "Document versions"
+msgstr "文档版本"
+
+msgctxt "STR_HIDDENINFO_NOTES"
+msgid "Notes"
+msgstr "备注"
+
+msgctxt "STR_HIDDENINFO_RECORDCHANGES"
+msgid "Recorded changes"
+msgstr "已经记录的更改"
+
+msgctxt "STR_HYPHENATION_BUTTON"
+msgid "Learn more"
+msgstr "了解更多"
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING"
+msgid "Allow updating"
+msgstr "允许更新"
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING_TOOLTIP"
+msgid "Only allow updating if you trust this document."
+msgstr "仅在您信任本文档时允许更新。"
+
+msgctxt "STR_INFOBAR_ALLOW_UPDATING_TOOLTIP_DISABLED"
+msgid ""
+"Active content is disabled in the security settings. It is not possible to "
+"allow updating."
+msgstr "已在安全设置中禁用活动内容。因此不能允许更新。"
+
+msgctxt "STR_INFOBAR_LINKS_DISABLED"
+msgid "Automatic update of external links has been disabled."
+msgstr "已禁用外部链接的自动更新。"
+
+msgctxt "STR_INFO_NOSEARCHRESULTS"
+msgid "No topics found."
+msgstr "没有找到主题。"
+
+msgctxt "STR_INFO_NOSEARCHTEXTFOUND"
+msgid "The text you entered was not found."
+msgstr "您输入的文字未找到。"
+
+msgctxt "STR_INFO_WRONGDOCFORMAT"
+msgid ""
+"This document must be saved in OpenDocument file format before it can be "
+"digitally signed."
+msgstr "要进行数字签名，您必须将文档保存为 OpenDocument 文档格式。"
+
+msgctxt "STR_INPUT_NEW"
+msgid "Enter new category name:"
+msgstr "请输入新类别名称："
+
+msgctxt "STR_KB"
+msgid "kB"
+msgstr "kB"
+
+msgctxt "STR_LABEL_FILEFORMAT"
+msgid "File format:"
+msgstr "文件格式:"
+
+msgctxt "STR_MACROS"
+msgid "Show Macros"
+msgstr "显示宏"
+
+msgctxt "STR_MACROS"
+msgid "Show Security Options"
+msgstr "显示安全性选项"
+
+msgctxt "STR_MACROS_DISABLED"
+msgid "Macros are disabled due to the Macro Security settings."
+msgstr "已经按照「宏安全性」设置禁用宏。"
+
+msgctxt "STR_MACROS_DISABLED_CONTENT_UNSIGNED"
+msgid ""
+"Macros are signed, but the document (containing document events) is not "
+"signed."
+msgstr "宏带有签名，但文档 (包含文档事件) 并没有签名。"
+
+msgctxt "STR_MACROS_DISABLED_SIGNATURE_INVALID"
+msgid "Macros are signed, but at least one signature has problems."
+msgstr "宏带有签名，但至少有一个签名存在问题。"
+
+msgctxt "STR_MACROS_DISABLED_TITLE"
+msgid "Macros disabled"
+msgstr "已禁用宏"
+
+msgctxt "STR_MACRO_LOSS"
+msgid ""
+"Do you really want to cancel the recording? Any steps recorded up to this "
+"point will be lost."
+msgstr "您真的要取消录制吗？所有当前的记录内容将会丢失。"
+
+msgctxt "STR_MASTER_SLIDE"
+msgid "Master Slide %1"
+msgstr "母版幻灯片 %1"
+
+msgctxt "STR_MASTER_SLIDES_ENTRY"
+msgid "Master Slides"
+msgstr "母版幻灯片"
+
+msgctxt "STR_MB"
+msgid "MB"
+msgstr "MB"
+
+msgctxt "STR_METHOD_TYPE_ENUM"
+msgid "enum"
+msgstr "enum"
+
+msgctxt "STR_METHOD_TYPE_OBJECT"
+msgid "object"
+msgstr "object"
+
+msgctxt "STR_METHOD_TYPE_SEQUENCE"
+msgid "sequence"
+msgstr "sequence"
+
+msgctxt "STR_METHOD_TYPE_STRUCT"
+msgid "struct"
+msgstr "struct"
+
+msgctxt "STR_MODULENOTINSTALLED"
+msgid ""
+"The action could not be executed. The %PRODUCTNAME program module needed for "
+"this action is currently not installed."
+msgstr "无法执行这个操作。该操作所需的 %PRODUCTNAME 模块目前没有安装。"
+
+msgctxt "STR_MSG_ERROR_DELETE_FOLDER"
+msgid ""
+"The following folders cannot be deleted:\n"
+"$1"
+msgstr ""
+"下列文件夹无法删除:\n"
+"$1"
+
+msgctxt "STR_MSG_ERROR_DELETE_TEMPLATE"
+msgid ""
+"The following templates cannot be deleted:\n"
+"$1"
+msgstr ""
+"下列模板无法删除:\n"
+"$1"
+
+msgctxt "STR_MSG_ERROR_EXPORT"
+msgid ""
+"Error exporting the following templates:\n"
+"$1"
+msgstr ""
+"导出下列模板时出错:\n"
+"$1"
+
+msgctxt "STR_MSG_ERROR_IMPORT"
+msgid ""
+"Error importing the following templates to $1:\n"
+"$2"
+msgstr ""
+"将下列模板导入至 $1 时出错:\n"
+"$2"
+
+msgctxt "STR_MSG_ERROR_LOCAL_MOVE"
+msgid ""
+"Error moving the following templates to $1.\n"
+"$2"
+msgstr ""
+"将下列模板移动到 $1 时出错。\n"
+"$2"
+
+msgctxt "STR_MSG_EXPORT_SUCCESS"
+msgid "$1 templates successfully exported."
+msgstr "$1 个模板已成功导出。"
+
+msgctxt "STR_MSG_QUERY_COPY"
+msgid ""
+"$1 could not be moved to the category \"$2\". Do you want to copy the "
+"template instead?"
+msgstr "无法将 $1 移动到类别「$2」。是否希望复制模板？"
+
+msgctxt "STR_NEW_FILENAME_SAVE"
+msgid ""
+"If you do not want to overwrite the original document, you should save your "
+"work under a new filename."
+msgstr "如果不想覆盖原始文档，则应该使用新文件名来保存工作。"
+
+msgctxt "STR_NEW_FROM_TEMPLATE"
+msgid "New From Template"
+msgstr "基于模板新建"
+
+msgctxt "STR_NODEFPRINTER"
+msgid ""
+"No default printer found.\n"
+"Please choose a printer and try again."
+msgstr ""
+"没有找到默认打印机。\n"
+"请您选择一个打印机，然后再重试打印。"
+
+msgctxt "STR_NONAME"
+msgid "Untitled"
+msgstr "未命名"
+
+msgctxt "STR_NONCHECKEDOUT_DOCUMENT"
+msgid "This document is not checked out on the server."
+msgstr "文档未在服务器上检出。"
+
+msgctxt "STR_NONE"
+msgid "- None -"
+msgstr "- 无 -"
+
+msgctxt "STR_NORECENT"
+msgid "No recent characters"
+msgstr "没有最近使用过的字符"
+
+msgctxt "STR_NOSHOWAGAIN"
+msgid "Don't show again"
+msgstr "不再显示"
+
+msgctxt "STR_NOSTARTPRINTER"
+msgid ""
+"Could not start printer.\n"
+"Please check your printer configuration."
+msgstr ""
+"无法启动打印机。\n"
+"请您检查打印机的配置。"
+
+msgctxt "STR_NO_ABS_URI_REF"
+msgid ""
+"\"$(ARG1)\" cannot be passed to an external application to open it (e.g., it "
+"might not be an absolute URL, or might denote no existing file)."
+msgstr ""
+"无法将 \"$(ARG1)\" 发送到外部应用程序来打开（可能的原因有：它不是绝对 URL、或"
+"者它指向的文件不存在）。"
+
+msgctxt "STR_NO_MODIFIED_PROPERTIES"
+msgid "All properties are inherited from parent style."
+msgstr "所有属性都从上一级样式继承。"
+
+msgctxt "STR_NO_NAME_SET"
+msgid "(no name set)"
+msgstr "(没有设置名称)"
+
+msgctxt "STR_NO_WEBBROWSER_FOUND"
+msgid ""
+"Opening \"$(ARG1)\" failed with error code $(ARG2) and message: \"$(ARG3)\"\n"
+"Maybe no web browser could be found on your system. In that case, please "
+"check your Desktop Preferences or install a web browser (for example, "
+"Firefox) in the default location requested during the browser installation."
+msgstr ""
+"打开 \"$(ARG1)\" 失败，错误代码为 $(ARG2)，提示信息:  \"$(ARG3)\"\n"
+"可能的原因是无法在您的系统中找到网页浏览器。如果确实是这个原因，请检查您的桌"
+"面设置，或者安装一个网页浏览器（比如火狐 Firefox），并且安装到浏览器安装程序"
+"建议的默认安装路径。"
+
+msgctxt "STR_OBJECT_INSPECTOR"
+msgid "UNO Object Inspector"
+msgstr "UNO 对象检视器"
+
+msgctxt "STR_OPEN"
+msgid "~Open"
+msgstr "打开(~O)"
+
+msgctxt "STR_PAGE"
+msgid "Page %1"
+msgstr "页面 %1"
+
+msgctxt "STR_PAGES_ENTRY"
+msgid "Pages"
+msgstr "页面"
+
+msgctxt "STR_PARAGRAPH"
+msgid "Paragraph %1"
+msgstr "段落 %1"
+
+msgctxt "STR_PARAGRAPHS_ENTRY"
+msgid "Paragraphs"
+msgstr "段落"
+
+msgctxt "STR_PARMETER_MODE_IN"
+msgid "[in]"
+msgstr "[in]"
+
+msgctxt "STR_PARMETER_MODE_IN_AND_OUT"
+msgid "[in&out]"
+msgstr "[in&out]"
+
+msgctxt "STR_PARMETER_MODE_OUT"
+msgid "[out]"
+msgstr "[out]"
+
+msgctxt "STR_PASSWD_EMPTY"
+msgid "(The password can be empty)"
+msgstr "(密码可以为空)"
+
+msgctxt "STR_PASSWD_MIN_LEN"
+msgid "(Minimum $(MINLEN) characters)"
+msgstr "(最少 $(MINLEN) 个字符)"
+
+msgctxt "STR_PASSWD_MIN_LEN1"
+msgid "(Minimum 1 character)"
+msgstr "(最少 1 个字符)"
+
+msgctxt "STR_PASSWORD_LEN"
+msgid "Password length"
+msgstr "密码长度"
+
+msgctxt "STR_PASSWORD_WARNING"
+msgid ""
+"The password you have entered causes interoperability issues. Please enter a "
+"password that is shorter than 52 bytes, or longer than 55 bytes."
+msgstr ""
+"您输入的密码长度不对，会带来互操作性问题。请输入长度小于52字节、或者大于55字"
+"节的密码。"
+
+msgctxt "STR_PB_COMPAREDOC"
+msgid "Compare with"
+msgstr "与之比较"
+
+msgctxt "STR_PB_MERGEDOC"
+msgid "Merge with"
+msgstr "与之合并"
+
+msgctxt "STR_PB_SAVEACOPY"
+msgid "Save a Copy"
+msgstr "保存副本"
+
+msgctxt "STR_PDF_EXPORT_SEND"
+msgid "Send"
+msgstr "发送"
+
+msgctxt "STR_PIVOT_TABLES_ENTRY"
+msgid "Pivot Tables"
+msgstr "数据透视表"
+
+msgctxt "STR_POOL_STYLE_NAME"
+msgid ""
+"Name already exists as a default Style.\n"
+"Please choose another name."
+msgstr ""
+"这个名称是一个默认样式的名称。\n"
+"请使用其他名称。"
+
+msgctxt "STR_PRESENTATION"
+msgid "Presentation"
+msgstr "演示文稿"
+
+msgctxt "STR_PRINT_NEWORI"
+msgid ""
+"The page size and orientation have been modified.\n"
+"Would you like to save the new settings in the\n"
+"active document?"
+msgstr ""
+"页面大小和页面方向都已经被修改。\n"
+"是否要在活动文档中\n"
+"保存新设置？"
+
+msgctxt "STR_PRINT_NEWORISIZE"
+msgid ""
+"The page size and orientation have been modified.\n"
+"Would you like to save the new settings in the\n"
+"active document?"
+msgstr ""
+"页面大小和页面方向都已经被修改。\n"
+"是否要在活动文档中\n"
+"保存新设置？"
+
+msgctxt "STR_PRINT_NEWSIZE"
+msgid ""
+"The page size has been modified.\n"
+"Should the new settings be saved\n"
+"in the active document?"
+msgstr ""
+"页面大小已经被修改。\n"
+"是否要在活动文档中\n"
+"保存新设置？"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_BOUND"
+msgid "bound"
+msgstr "bound"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_CONSTRAINED"
+msgid "constrained"
+msgstr "constrained"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_GET"
+msgid "get"
+msgstr "get"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_IS_ATTRIBUTE"
+msgid "attribute"
+msgstr "attribute"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_MAYBEAMBIGUOUS"
+msgid "may be ambiguous"
+msgstr "may be ambiguous"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_MAYBEDEFAULT"
+msgid "may be default"
+msgstr "may be default"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_MAYBEVOID"
+msgid "may be void"
+msgstr "may be void"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_READONLY"
+msgid "read-only"
+msgstr "read-only"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_REMOVABLE"
+msgid "removeable"
+msgstr "removeable"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_SET"
+msgid "set"
+msgstr "set"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_TRANSIENT"
+msgid "transient"
+msgstr "transient"
+
+msgctxt "STR_PROPERTY_ATTRIBUTE_WRITEONLY"
+msgid "write-only"
+msgstr "write-only"
+
+msgctxt "STR_PROPERTY_TYPE_IS_ENUMERATION"
+msgid "enumeration"
+msgstr "enumeration"
+
+msgctxt "STR_PROPERTY_TYPE_IS_INDEX_CONTAINER"
+msgid "index container"
+msgstr "index container"
+
+msgctxt "STR_PROPERTY_TYPE_IS_NAMED_CONTAINER"
+msgid "name container"
+msgstr "name container"
+
+msgctxt "STR_PROPERTY_VALUE_OBJECT"
+msgid "<Object@%1>"
+msgstr "<Object@%1>"
+
+msgctxt "STR_PROPERTY_VALUE_SEQUENCE"
+msgid "<Sequence [%1]>"
+msgstr "<Sequence [%1]>"
+
+msgctxt "STR_PROPERTY_VALUE_STRUCT"
+msgid "<Struct>"
+msgstr "<Struct>"
+
+msgctxt "STR_QMSG_SEL_FOLDER_DELETE"
+msgid "Do you want to delete the selected category?"
+msgstr "是否要删除选中的类别？"
+
+msgctxt "STR_QMSG_SEL_TEMPLATE_DELETE"
+msgid "Do you want to delete the selected templates?"
+msgstr "是否要删除选中的模板?"
+
+msgctxt "STR_QMSG_TEMPLATE_OVERWRITE"
+msgid "A template named $1 already exists in $2. Do you want to overwrite it?"
+msgstr "在 $2 中已存在名为 $1 的模板。要覆盖它吗？"
+
+msgctxt "STR_QRYTEMPL_KEEP_BTN"
+msgid "~Keep Old Styles"
+msgstr "保留旧的样式(~K)"
+
+msgctxt "STR_QRYTEMPL_MESSAGE"
+msgid ""
+"The template '$(ARG1)' on which this document is based, has been modified. "
+"Do you want to update the styles of the current document, using the modified "
+"template?"
+msgstr ""
+"本文档所使用的模板「$(ARG1)」已被修改，您可以将文档中的各样式更新为修改后模板"
+"中的样式，基于样式的格式也会随之变动。您是否希望更新当前文档中的样式？"
+
+msgctxt "STR_QRYTEMPL_UPDATE_BTN"
+msgid "~Update Styles"
+msgstr "更新样式(~U)"
+
+msgctxt "STR_QUERY_ALIENFORMAT_No"
+msgid "Use %DEFAULTEXTENSION Format"
+msgstr "使用 %DEFAULTEXTENSION 格式"
+
+msgctxt "STR_QUERY_ALIENFORMAT_QUESTION"
+msgid ""
+"Use the default ODF file format (*.%EXTENSION) to be sure that the document "
+"is saved correctly."
+msgstr "使用默认的 ODF 文件格式 (*.%EXTENSION) 可确保能正确无误地保存文档。"
+
+msgctxt "STR_QUERY_ALIENFORMAT_TEXT"
+msgid ""
+"This document may contain formatting or content that cannot be saved in the "
+"currently selected file format “%FORMATNAME (*.%EXTENSION)”."
+msgstr ""
+"此文档中可能含有无法以当前所选文件格式「%FORMATNAME (*.%EXTENSION)」保存的格"
+"式或内容。"
+
+msgctxt "STR_QUERY_ALIENFORMAT_TITLE"
+msgid "Non-standard file format"
+msgstr "非标准文件格式"
+
+msgctxt "STR_QUERY_ALIENFORMAT_YES"
+msgid "Use %FORMATNAME Format"
+msgstr "使用 %FORMATNAME 格式"
+
+msgctxt "STR_QUERY_CANCELCHECKOUT"
+msgid ""
+"This will discard all changes on the server since check-out.\n"
+"Do you want to proceed?"
+msgstr ""
+"这将丢弃检出后服务器上的所有更改。\n"
+"是否继续？"
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_QUESTION"
+msgid "Do you want to clear all unavailable Documents?"
+msgstr "您要清除所有无法访问的文档吗？"
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TEXT"
+msgid "This action is irreversible."
+msgstr "此操作无法恢复。"
+
+msgctxt "STR_QUERY_CLR_UNAVAILABLE_DOCS_TITLE"
+msgid "Clear Unavailable Documents"
+msgstr "清除无法访问的文档"
+
+msgctxt "STR_QUERY_LASTVERSION"
+msgid "Cancel all changes?"
+msgstr "要取消所有修改吗？"
+
+msgctxt "STR_QUERY_OPENASTEMPLATE"
+msgid ""
+"This document cannot be edited, possibly due to missing access rights. Do "
+"you want to edit a copy of the document?"
+msgstr "无法编辑此文档，原因可能是缺少访问权限。是否要编辑该文档的副本？"
+
+msgctxt "STR_QUERY_OPENASTEMPLATE_ALLOW_IGNORE"
+msgid "You can also try to ignore the lock and open the file for editing."
+msgstr "您也可以尝试忽略锁定并打开文件进行编辑"
+
+msgctxt "STR_QUERY_OPENASTEMPLATE_LOCKED"
+msgid ""
+"This document cannot be edited, because it is locked in another session."
+"%LOCKINFO\n"
+"Do you want to edit a copy of the document?"
+msgstr ""
+"该文档已被锁定在另一个会话中，因此无法对其进行编辑。%LOCKINFO\n"
+"您要编辑该文档的副本吗？"
+
+msgctxt "STR_QUERY_OPENASTEMPLATE_OPENCOPY_BTN"
+msgid "Open ~Copy"
+msgstr "打开副本(~C)"
+
+msgctxt "STR_QUERY_OPENASTEMPLATE_OPEN_BTN"
+msgid "~Open"
+msgstr "打开(~O)"
+
+msgctxt "STR_QUERY_OVERWRITE"
+msgid "Style already exists. Overwrite?"
+msgstr "样式已存在。是否覆盖？"
+
+msgctxt "STR_QUERY_REMEMBERSIGNATURE"
+msgid "Do you want to remember that signature for each save?"
+msgstr "您是否要记住那个签名以备每次保存时使用？"
+
+msgctxt "STR_QUERY_UPDATE_LINKS"
+msgid ""
+"The document %{filename} contains one or more links to external data.\n"
+"\n"
+"Would you like to change the document, and update all links\n"
+"to get the most recent data?"
+msgstr ""
+"文件「%{filename}」中包含一个或多个指向外部数据的链接。\n"
+"\n"
+"您要改动该文件，更新全部链接以获取最新的数据吗？"
+
+msgctxt "STR_QUICKSTART_EXIT"
+msgid "Exit Quickstarter"
+msgstr "退出「快速启动器」"
+
+msgctxt "STR_QUICKSTART_FILE"
+msgid "File"
+msgstr "文件"
+
+msgctxt "STR_QUICKSTART_FILEOPEN"
+msgid "Open Document..."
+msgstr "打开文档..."
+
+msgctxt "STR_QUICKSTART_FROMTEMPLATE"
+msgid "Template Manager..."
+msgstr "模板管理器..."
+
+msgctxt "STR_QUICKSTART_LNKNAME"
+msgid "%PRODUCTNAME %PRODUCTVERSION"
+msgstr "%PRODUCTNAME %PRODUCTVERSION"
+
+msgctxt "STR_QUICKSTART_PRELAUNCH"
+msgid "Load %PRODUCTNAME During System Start-Up"
+msgstr "系统启动时加载 %PRODUCTNAME"
+
+msgctxt "STR_QUICKSTART_RECENTDOC"
+msgid "Recent Documents"
+msgstr "最近的文档"
+
+msgctxt "STR_QUICKSTART_STARTCENTER"
+msgid "Startcenter"
+msgstr "启动中心"
+
+msgctxt "STR_QUICKSTART_TIP"
+msgid "%PRODUCTNAME %PRODUCTVERSION Quickstarter"
+msgstr "%PRODUCTNAME %PRODUCTVERSION 快速启动器"
+
+msgctxt "STR_QUITAPP"
+msgid "E~xit %PRODUCTNAME"
+msgstr "退出 %PRODUCTNAME(~X)"
+
+msgctxt "STR_READONLY"
+msgid " (read-only)"
+msgstr "  (只读)"
+
+msgctxt "STR_READONLY_DOCUMENT"
+msgid "This document is open in read-only mode."
+msgstr "该文档以只读模式打开。"
+
+msgctxt "STR_READONLY_EDIT"
+msgid "Edit Document"
+msgstr "编辑文档"
+
+msgctxt "STR_READONLY_FINISH_SIGN"
+msgid "Finish Signing"
+msgstr "完成签名"
+
+msgctxt "STR_READONLY_PDF"
+msgid "This PDF is open in read-only mode to allow signing the existing file."
+msgstr "当前的 PDF 文件以只读模式打开以允许对现有文件签名。"
+
+msgctxt "STR_READONLY_SIGN"
+msgid "Sign Document"
+msgstr "对文档签名"
+
+msgctxt "STR_RECENT"
+msgid "Recently used"
+msgstr "最近使用"
+
+msgctxt "STR_REDACTION_EDIT_TARGET"
+msgid "Edit Target"
+msgstr "编辑目标"
+
+msgctxt "STR_REDACTION_FIELDS_REQUIRED"
+msgid "All fields are required"
+msgstr "所有字段均为必需"
+
+msgctxt "STR_REDACTION_JSON_FILE_FILTER"
+msgid "Target Set (*.json)"
+msgstr "目标集 (*.json)"
+
+msgctxt "STR_REDACTION_LOAD_TARGETS"
+msgid "Load Targets"
+msgstr "读取目标"
+
+msgctxt "STR_REDACTION_MULTI_DELETE"
+msgid "Are you sure you would like to delete $(TARGETSCOUNT) targets at once?"
+msgstr "您确定要一次性删除 $(TARGETSCOUNT) 个目标吗？"
+
+msgctxt "STR_REDACTION_MULTI_EDIT"
+msgid ""
+"You have selected multiple targets, but only one target can be edited at "
+"once."
+msgstr "您选择了多个目标，但是每次只能编辑一个目标。"
+
+msgctxt "STR_REDACTION_MULTI_IMAGE_TARGETS"
+msgid ""
+"An 'Image' target already exists, which redacts all the images in the "
+"document."
+msgstr "已经有名为「图像」的目标了，该目标会遮盖文档中的全部图像。"
+
+msgctxt "STR_REDACTION_NO"
+msgid "No"
+msgstr "否"
+
+msgctxt "STR_REDACTION_NO_DRAW_WARNING"
+msgid ""
+"Draw module is needed for redaction. Please make sure you have %PRODUCTNAME "
+"Draw installed and working correctly."
+msgstr ""
+"遮盖保密内容需要 Draw 模块。请确认您已经安装 %PRODUCTNAME Draw 并且能正常运"
+"行。"
+
+msgctxt "STR_REDACTION_SAVE_TARGETS"
+msgid "Save Targets"
+msgstr "保存目标"
+
+msgctxt "STR_REDACTION_TARGET"
+msgid "Target"
+msgstr "目标"
+
+msgctxt "STR_REDACTION_TARGET_ADD_ERROR"
+msgid "An error occurred while adding new target. Please report this incident."
+msgstr "添加新目标时发生错误。请报告这一问题。"
+
+msgctxt "STR_REDACTION_TARGET_NAME_CLASH"
+msgid "There is already a target with this name"
+msgstr "已经存在使用了该名称的目标"
+
+msgctxt "STR_REDACTION_TARGET_TYPE_IMAGE"
+msgid "Image"
+msgstr "图像"
+
+msgctxt "STR_REDACTION_TARGET_TYPE_PREDEF"
+msgid "Predefined"
+msgstr "预定义"
+
+msgctxt "STR_REDACTION_TARGET_TYPE_REGEX"
+msgid "Regular expression"
+msgstr "正则表达式"
+
+msgctxt "STR_REDACTION_TARGET_TYPE_TEXT"
+msgid "Text"
+msgstr "文本"
+
+msgctxt "STR_REDACTION_TARGET_TYPE_UNKNOWN"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "STR_REDACTION_YES"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "STR_REFRESH_MASTER_PASSWORD"
+msgid ""
+"The master password is stored in an outdated format, you should refresh it"
+msgstr "现在用于保存主密码的格式已陈旧过时，请您刷新"
+
+msgctxt "STR_REFRESH_PASSWORD"
+msgid "Refresh Password"
+msgstr "刷新密码"
+
+msgctxt "STR_RENAME_TEMPLATE"
+msgid "Enter new template name:"
+msgstr "请输入新的模板名称："
+
+msgctxt "STR_REPAIREDDOCUMENT"
+msgid " (repaired document)"
+msgstr " (已修复的文档)"
+
+msgctxt "STR_RESET"
+msgid "~Reset"
+msgstr "重置(~R)"
+
+msgctxt "STR_RESET_DEFAULT"
+msgid "Reset De~fault"
+msgstr "重置默认模板(~F)"
+
+msgctxt "STR_RESET_PROPERTY_TOOLTIP"
+msgid "Reset this property to inherit from parent style"
+msgstr "将此属性重置为从上一级样式继承"
+
+msgctxt "STR_SAVEACOPY"
+msgid "Save a Copy..."
+msgstr "保存副本..."
+
+msgctxt "STR_SAVEASDOC"
+msgid "Save ~As..."
+msgstr "另存为(~A)..."
+
+msgctxt "STR_SAVEDOC"
+msgid "~Save"
+msgstr "保存(~S)"
+
+msgctxt "STR_SECURITY_WARNING_NO_HYPERLINKS"
+msgid ""
+"For security reasons, the hyperlink cannot be executed.\n"
+"The stated address will not be opened."
+msgstr ""
+"基于安全原因，无法执行该超链接。\n"
+"指定的地址将不会被打开。"
+
+msgctxt "STR_SFX_EXPLORERFILE_BUTTONINSERT"
+msgid "~Insert"
+msgstr "插入(~I)"
+
+msgctxt "STR_SFX_EXPLORERFILE_EXPORT"
+msgid "Export"
+msgstr "导出"
+
+msgctxt "STR_SFX_EXPLORERFILE_INSERT"
+msgid "Insert"
+msgstr "插入"
+
+msgctxt "STR_SFX_FILEDLG_ACTUALVERSION"
+msgid "Current version"
+msgstr "当前的版本"
+
+msgctxt "STR_SFX_FILTERNAME_ALL"
+msgid "All files"
+msgstr "所有文件"
+
+msgctxt "STR_SFX_FILTERNAME_PDF"
+msgid "PDF files"
+msgstr "PDF 文件"
+
+msgctxt "STR_SFX_IMPORT_ALL_IMAGES"
+msgid "<All images>"
+msgstr "<所有图像>"
+
+msgctxt "STR_SFX_NEWOFFICEDOC"
+msgid "%PRODUCTNAME document"
+msgstr "%PRODUCTNAME 文档"
+
+msgctxt "STR_SFX_QUERY_WRONG_TYPE"
+msgid ""
+"The value entered does not match the specified type.\n"
+"The value will be stored as text."
+msgstr ""
+"输入的值与指定的类型不匹配。\n"
+"该值将会被存储为文本类型。"
+
+msgctxt "STR_SFX_RENAME"
+msgid "~Rename"
+msgstr "重命名(~R)"
+
+msgctxt "STR_SHAPE"
+msgid "Shape %1"
+msgstr "形状 %1"
+
+msgctxt "STR_SHAPES_NODE"
+msgid "Shapes"
+msgstr "形状"
+
+msgctxt "STR_SHARED"
+msgid " (shared)"
+msgstr " (共享的)"
+
+msgctxt "STR_SHEET"
+msgid "Sheet %1"
+msgstr "工作表 %1"
+
+msgctxt "STR_SHEETS_ENTRY"
+msgid "Sheets"
+msgstr "工作表"
+
+msgctxt "STR_SID_NAVIGATOR"
+msgid "Navigator"
+msgstr "导航"
+
+msgctxt "STR_SID_QUICKFIND"
+msgid "Quick Find"
+msgstr "快速查找"
+
+msgctxt "STR_SIGNATURE_BROKEN"
+msgid "This document has an invalid signature."
+msgstr "此文档的签名无效。"
+
+msgctxt "STR_SIGNATURE_INVALID"
+msgid "The signature was valid, but the document has been modified"
+msgstr "签名有效，但是文档已被修改"
+
+msgctxt "STR_SIGNATURE_NOTVALIDATED"
+msgid ""
+"At least one signature has problems: the certificate could not be validated."
+msgstr "至少有一个签名存在问题：无法验证证书。"
+
+msgctxt "STR_SIGNATURE_NOTVALIDATED_PARTIAL_OK"
+msgid ""
+"The certificate could not be validated and the document is only partially "
+"signed."
+msgstr "无法验证证书，文档仅部分签署。"
+
+msgctxt "STR_SIGNATURE_OK"
+msgid "This document is digitally signed and the signature is valid."
+msgstr "此文档已被数字签名，并且签名有效。"
+
+msgctxt "STR_SIGNATURE_PARTIAL_OK"
+msgid ""
+"At least one signature has problems: the document is only partially signed."
+msgstr "至少有一个签名存在问题：文档仅有一部分被签名。"
+
+msgctxt "STR_SIGNATURE_SHOW"
+msgid "Show Signatures"
+msgstr "显示签名"
+
+msgctxt "STR_SLIDE"
+msgid "Slide %1"
+msgstr "幻灯片 %1"
+
+msgctxt "STR_SLIDES_ENTRY"
+msgid "Slides"
+msgstr "幻灯片"
+
+msgctxt "STR_SPREADSHEET"
+msgid "Spreadsheet"
+msgstr "电子表格"
+
+msgctxt "STR_STANDARD"
+msgid "Standard"
+msgstr "标准"
+
+msgctxt "STR_STANDARD_SHORTCUT"
+msgid "Standard"
+msgstr "标准"
+
+msgctxt "STR_STYLES_ENTRY"
+msgid "Styles"
+msgstr "样式"
+
+msgctxt "STR_STYLEUSEDBY"
+msgid "(used by: %STYLELIST)"
+msgstr "(由以下样式使用：%STYLELIST)"
+
+msgctxt "STR_STYLE_FILTER_HIERARCHICAL"
+msgid "Hierarchical"
+msgstr "等级式"
+
+msgctxt "STR_TABLES_ENTRY"
+msgid "Tables"
+msgstr "表格"
+
+msgctxt "STR_TABPAGE_INVALIDNAME"
+msgid "This name is already in use."
+msgstr "该名称已被使用。"
+
+msgctxt "STR_TABPAGE_INVALIDPARENT"
+msgid ""
+"This Style cannot be used as a base Style,\n"
+"because it would result in a recursive reference."
+msgstr ""
+"该样式不能作为基准样式，\n"
+"因为这将会导致循环引用。"
+
+msgctxt "STR_TABPAGE_INVALIDSTYLE"
+msgid "This Style does not exist."
+msgstr "该样式不存在。"
+
+msgctxt "STR_TARGET_DOC_NOT_CLASSIFIED"
+msgid "This document must be classified before the clipboard can be pasted."
+msgstr "粘贴剪贴板之前，必须先对文档设置保密级别。"
+
+msgctxt "STR_TEMPLATE_FILTER"
+msgid "Templates"
+msgstr "模板"
+
+msgctxt "STR_TEMPLATE_NAME1"
+msgid "Grey Elegant"
+msgstr "优雅灰"
+
+msgctxt "STR_TEMPLATE_NAME10"
+msgid "Freshes"
+msgstr "清新"
+
+msgctxt "STR_TEMPLATE_NAME11"
+msgid "Inspiration"
+msgstr "灵感"
+
+msgctxt "STR_TEMPLATE_NAME12"
+msgid "Lights"
+msgstr "灯光"
+
+msgctxt "STR_TEMPLATE_NAME13"
+msgid "Growing Liberty"
+msgstr "无拘生长"
+
+msgctxt "STR_TEMPLATE_NAME14"
+msgid "Metropolis"
+msgstr "大都市"
+
+msgctxt "STR_TEMPLATE_NAME15"
+msgid "Midnightblue"
+msgstr "暗夜蓝"
+
+msgctxt "STR_TEMPLATE_NAME16"
+msgid "Nature Illustration"
+msgstr "自然插图"
+
+msgctxt "STR_TEMPLATE_NAME17"
+msgid "Pencil"
+msgstr "铅笔"
+
+msgctxt "STR_TEMPLATE_NAME18"
+msgid "Piano"
+msgstr "钢琴"
+
+msgctxt "STR_TEMPLATE_NAME19"
+msgid "Portfolio"
+msgstr "作品集"
+
+msgctxt "STR_TEMPLATE_NAME2"
+msgid "Beehive"
+msgstr "蜂窝"
+
+msgctxt "STR_TEMPLATE_NAME20"
+msgid "Progress"
+msgstr "进步"
+
+msgctxt "STR_TEMPLATE_NAME21"
+msgid "Sunset"
+msgstr "日落"
+
+msgctxt "STR_TEMPLATE_NAME22"
+msgid "Vintage"
+msgstr "复古"
+
+msgctxt "STR_TEMPLATE_NAME23"
+msgid "Vivid"
+msgstr "鲜明"
+
+msgctxt "STR_TEMPLATE_NAME24"
+msgid "CV"
+msgstr "履历"
+
+msgctxt "STR_TEMPLATE_NAME25"
+msgid "Resume"
+msgstr "简历"
+
+msgctxt "STR_TEMPLATE_NAME26"
+msgid "Default"
+msgstr "默认"
+
+msgctxt "STR_TEMPLATE_NAME27"
+msgid "Modern"
+msgstr "现代"
+
+msgctxt "STR_TEMPLATE_NAME28"
+msgid "Modern business letter sans-serif"
+msgstr "现代商务书信函无衬线体"
+
+msgctxt "STR_TEMPLATE_NAME29"
+msgid "Modern business letter serif"
+msgstr "现代商务书信函衬线体"
+
+msgctxt "STR_TEMPLATE_NAME3"
+msgid "Blue Curve"
+msgstr "蓝色曲线"
+
+msgctxt "STR_TEMPLATE_NAME30"
+msgid "Businesscard with logo"
+msgstr "名片带 Logo"
+
+msgctxt "STR_TEMPLATE_NAME31"
+msgid "Simple"
+msgstr "简洁"
+
+msgctxt "STR_TEMPLATE_NAME32"
+msgid "BPMN"
+msgstr "业务流程 (BPMN)"
+
+msgctxt "STR_TEMPLATE_NAME33"
+msgid "Simplified Chinese Normal"
+msgstr "普通简体中文"
+
+msgctxt "STR_TEMPLATE_NAME34"
+msgid "Japanese Normal"
+msgstr "普通日文"
+
+msgctxt "STR_TEMPLATE_NAME4"
+msgid "Blueprint Plans"
+msgstr "蓝图计划"
+
+msgctxt "STR_TEMPLATE_NAME5"
+msgid "Candy"
+msgstr "糖果"
+
+msgctxt "STR_TEMPLATE_NAME6"
+msgid "Yellow Idea"
+msgstr "灵光闪现"
+
+msgctxt "STR_TEMPLATE_NAME7"
+msgid "DNA"
+msgstr "DNA"
+
+msgctxt "STR_TEMPLATE_NAME8"
+msgid "Focus"
+msgstr "焦点"
+
+msgctxt "STR_TEMPLATE_NAME9"
+msgid "Forestbird"
+msgstr "森林鸟"
+
+msgctxt "STR_TEMPLATE_SELECTION"
+msgid "Select a Template"
+msgstr "选择模板"
+
+msgctxt "STR_TEMPLATE_TOOLTIP"
+msgid ""
+"Title: $1\n"
+"Category: $2"
+msgstr ""
+"标题: $1\n"
+"类别: $2"
+
+msgctxt "STR_TEXT_PORTION"
+msgid "Text Portion %1"
+msgstr "文本部分 %1"
+
+msgctxt "STR_TOOLTIP_ERROR_RENAME_TEMPLATE"
+msgid "There is another template with the name $1 in $2."
+msgstr "在 $2 中已有另外一个名为 $1 的模板。"
+
+msgctxt "STR_TRACK_CHANGES_BUTTON"
+msgid "Show Toolbar"
+msgstr "显示工具栏"
+
+msgctxt "STR_TRACK_CHANGES_BUTTON_HIDE"
+msgid "Hide Toolbar"
+msgstr "隐藏工具栏"
+
+msgctxt "STR_VCLGEN_TEXT"
+msgid ""
+"Look for a desktop environment integration package offered by your "
+"distribution."
+msgstr "请查询您的发行版提供哪些桌面集成环境软件包。"
+
+msgctxt "STR_VCLGEN_TITLE"
+msgid "Fallback UI controls in use"
+msgstr "正在使用备用方案的用户界面控件"
+
+msgctxt "STR_VIEWVERSIONCOMMENT"
+msgid "View Version Comment"
+msgstr "查看版本注释"
+
+msgctxt "STR_WELCOME_APPLY"
+msgid "~Apply"
+msgstr "应用(~A)"
+
+msgctxt "STR_WELCOME_CLOSE"
+msgid "~Close"
+msgstr "关闭(~C)"
+
+msgctxt "STR_WELCOME_LINE1"
+msgid "Welcome to %PRODUCTNAME!"
+msgstr " "
+
+msgctxt "STR_WELCOME_LINE2"
+msgid "Drop a document here or open an app to create one."
+msgstr " "
+
+msgctxt "STR_WELCOME_NEXT"
+msgid "~Next"
+msgstr "下一步(~N)"
+
+msgctxt "STR_WELCOME_TEXT"
+msgid ""
+"You are running %PRODUCTNAME for the first time.\n"
+"\n"
+"Please take a moment to personalize your settings."
+msgstr ""
+"这是您首次运行 %PRODUCTNAME。\n"
+"\n"
+"请花少许时间调整您的个人设置。"
+
+msgctxt "STR_WHATSNEW_BUTTON"
+msgid "~Release Notes"
+msgstr "发行说明(~R)"
+
+msgctxt "STR_WHATSNEW_TEXT"
+msgid ""
+"You are running version %PRODUCTVERSION of %PRODUCTNAME for the first "
+"time. \n"
+"\n"
+"Do you want to learn what's new?"
+msgstr ""
+"这是您首次运行 %PRODUCTNAME 的 %PRODUCTVERSION 版本。\n"
+"\n"
+"是否希望了解一下新功能?"
+
+msgctxt "STR_WINDOW_TITLE_RENAME_CATEGORY"
+msgid "Rename Category"
+msgstr "重命名类别"
+
+msgctxt "STR_WINDOW_TITLE_RENAME_NEW_CATEGORY"
+msgid "New Category"
+msgstr "新类别"
+
+msgctxt "STR_WINDOW_TITLE_RENAME_TEMPLATE"
+msgid "Rename"
+msgstr "重命名"
+
+msgctxt "STR_XMLSEC_ODF12_EXPECTED"
+msgid ""
+"The document format version is set to ODF 1.1 (OpenOffice.org 2.x) in Tools-"
+"Options-Load/Save-General. Signing documents requires ODF 1.2 "
+"(OpenOffice.org 3.x)."
+msgstr ""
+"在「工具」-「选项」-「装入/保存」-「一般」中，文档格式版本被设置为 ODF 1.1 "
+"(OpenOffice.org 2.x)。签名文档需要 ODF 1.2 (OpenOffice.org 3.x)。"
+
+msgctxt "STR_XMLSEC_QUERY_SAVESIGNEDBEFORESIGN"
+msgid ""
+"The document has to be saved before it can be signed. Saving the document "
+"removes all present signatures.\n"
+"Do you want to save the document?"
+msgstr ""
+"该文档必须保存后才能签名。保存文档的话将删除所有已有的签名。\n"
+"是否要保存文档？"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Business Correspondence"
+msgstr "商务信函"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Drawings"
+msgstr "绘图"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Localization"
+msgstr "本地语言文字"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "My Templates"
+msgstr "我的模板"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Other Business Documents"
+msgstr "其他商务文档"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Personal Correspondence and Documents"
+msgstr "私人信函和文档"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Presentations"
+msgstr "演示文稿"
+
+msgctxt "TEMPLATE_LONG_NAMES_ARY"
+msgid "Styles"
+msgstr "样式"
+
+msgctxt "addtargetdialog|AddTargetDialog"
+msgid "Add Target"
+msgstr "添加目标"
+
+msgctxt "addtargetdialog|checkboxCaseSensitive"
+msgid "Match case"
+msgstr "匹配大小写"
+
+msgctxt "addtargetdialog|checkboxWholeWords"
+msgid "Whole words only"
+msgstr "全字匹配"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Credit card numbers"
+msgstr "信用卡号码"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Dates (Numerical)"
+msgstr "数字日期"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Email addresses"
+msgstr "电子邮件地址"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "IP addresses"
+msgstr "IP 地址"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "National Insurance Number (UK)"
+msgstr "国家社会保险号码 (英国)"
+
+msgctxt "addtargetdialog|content_predef"
+msgid "Social Security Number (US)"
+msgstr "社会安全号码 (美国)"
+
+msgctxt "addtargetdialog|label_content"
+msgid "Content:"
+msgstr "内容:"
+
+msgctxt "addtargetdialog|label_content_predef"
+msgid "Content:"
+msgstr "内容:"
+
+msgctxt "addtargetdialog|label_name"
+msgid "Name:"
+msgstr "名称:"
+
+msgctxt "addtargetdialog|label_type"
+msgid "Type:"
+msgstr "类型:"
+
+msgctxt "addtargetdialog|type"
+msgid "All Images"
+msgstr "全部图像"
+
+msgctxt "addtargetdialog|type"
+msgid "Predefined"
+msgstr "预定义"
+
+msgctxt "addtargetdialog|type"
+msgid "Regular expression"
+msgstr "正则表达式"
+
+msgctxt "addtargetdialog|type"
+msgid "Text"
+msgstr "文本"
+
+msgctxt "autoredactdialog|AutoRedactDialog"
+msgid "Automatic Redaction"
+msgstr "自动遮盖保密内容"
+
+msgctxt "autoredactdialog|add"
+msgid "Add Target"
+msgstr "添加目标"
+
+msgctxt "autoredactdialog|btnLoadTargets"
+msgid "Load Targets"
+msgstr "读取目标"
+
+msgctxt "autoredactdialog|btnSaveTargets"
+msgid "Save Targets"
+msgstr "保存目标"
+
+msgctxt "autoredactdialog|delete"
+msgid "Delete Target"
+msgstr "删除目标"
+
+msgctxt "autoredactdialog|description"
+msgid "Type"
+msgstr "类型"
+
+msgctxt "autoredactdialog|edit"
+msgid "Edit Target"
+msgstr "编辑目标"
+
+msgctxt "autoredactdialog|target"
+msgid "Content"
+msgstr "内容"
+
+msgctxt "autoredactdialog|target"
+msgid "Match case"
+msgstr "匹配大小写"
+
+msgctxt "autoredactdialog|target"
+msgid "Target Name"
+msgstr "目标名称"
+
+msgctxt "autoredactdialog|target"
+msgid "Whole words"
+msgstr "全字匹配"
+
+msgctxt "bookmarkdialog|BookmarkDialog"
+msgid "Add to Bookmarks"
+msgstr "添加到书签"
+
+msgctxt "bookmarkdialog|alttitle"
+msgid "Rename Bookmark"
+msgstr "重命名书签"
+
+msgctxt "bookmarkdialog|label2"
+msgid "Bookmark:"
+msgstr "书签:"
+
+msgctxt "bookmarkmenu|delete"
+msgid "Delete"
+msgstr "删除"
+
+msgctxt "bookmarkmenu|display"
+msgid "Display"
+msgstr "显示"
+
+msgctxt "bookmarkmenu|rename"
+msgid "Rename..."
+msgstr "重命名..."
+
+msgctxt "charmapcontrol|label1"
+msgid "Favorites"
+msgstr "收藏"
+
+msgctxt "charmapcontrol|label2"
+msgid "Recent"
+msgstr "最近"
+
+msgctxt "charmapcontrol|specialchardlg"
+msgid "More Characters…"
+msgstr "更多字符..."
+
+msgctxt "charviewmenu|clearallchar"
+msgid "Clear All"
+msgstr "全部清除"
+
+msgctxt "charviewmenu|clearchar"
+msgid "Remove"
+msgstr "移除"
+
+msgctxt "checkin|CheckinDialog"
+msgid "Check-In"
+msgstr "检入"
+
+msgctxt "checkin|MajorVersion"
+msgid "New major version"
+msgstr "新的主版本"
+
+msgctxt "checkin|label2"
+msgid "Version comment:"
+msgstr "版本注释:"
+
+msgctxt "cmisline|no"
+msgid "No"
+msgstr "否"
+
+msgctxt "cmisline|type"
+msgid "Type"
+msgstr "类型"
+
+msgctxt "cmisline|yes"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "commandpopup|entry"
+msgid "Search command"
+msgstr "搜索命令"
+
+msgctxt "commontemplate|STR_HIERARCHICAL_CHECKBOX"
+msgid "Hierarchical"
+msgstr "等级式"
+
+msgctxt "commontemplate|STR_PREVIEW_CHECKBOX"
+msgid "Preview"
+msgstr "预览"
+
+msgctxt "commontemplate|STR_SPOTLIGHT_CHECKBOX"
+msgid "Spotlight"
+msgstr "聚焦"
+
+msgctxt "custominfopage|add"
+msgid "Add _Property"
+msgstr "添加属性(_P)"
+
+msgctxt "custominfopage|extended_tip|CustomInfoPage"
+msgid "Allows you to assign custom information fields to your document."
+msgstr "您可以为文档指定自定义的信息字段。"
+
+msgctxt "custominfopage|extended_tip|add"
+msgid "Click to add a new row to the Properties list."
+msgstr "点击以向「属性」列表中添加一个新行。"
+
+msgctxt "custominfopage|extended_tip|properties"
+msgid ""
+"Enter your custom contents. You can change the name, type, and contents of "
+"each row. You can add or remove rows. The items will be exported as metadata "
+"to other file formats."
+msgstr ""
+"输入自定义内容。您可以更改每一行的名称、类型和内容。您可以添加或删除行。这些"
+"项将会作为元数据导出到其他文件格式。"
+
+msgctxt "custominfopage|name"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "custominfopage|type"
+msgid "Type"
+msgstr "类型"
+
+msgctxt "custominfopage|value"
+msgid "Value"
+msgstr "值"
+
+msgctxt "deck|SFX_STR_SIDEBAR_CLOSE_DECK"
+msgid "Close Sidebar Deck"
+msgstr "关闭侧边栏面板"
+
+msgctxt "deck|SFX_STR_SIDEBAR_HELP_DECK"
+msgid "Help about this sidebar deck"
+msgstr "关于此侧边栏的帮助"
+
+msgctxt "deck|SFX_STR_SIDEBAR_HELP_DECK"
+msgid "Sidebar Deck Help"
+msgstr "侧边栏帮助"
+
+msgctxt "descriptioninfopage|extended_tip|DescriptionInfoPage"
+msgid "Contains descriptive information about the document."
+msgstr "含有文档的描述性信息。"
+
+msgctxt "descriptioninfopage|extended_tip|comments"
+msgid "Enter comments to help identify the document."
+msgstr "输入有助于识别文档的注释。"
+
+msgctxt "descriptioninfopage|extended_tip|contributor"
+msgid ""
+"Enter the names of the people, organizations, or other entities that have "
+"made contributions to the document."
+msgstr "输入为文档做出贡献的个人、组织或其他实体的名称。"
+
+msgctxt "descriptioninfopage|extended_tip|coverage"
+msgid ""
+"Enter the time, place, or jurisdiction that the document is relevant to."
+msgstr "输入与文档相关的时间、地点或司法管辖区。"
+
+msgctxt "descriptioninfopage|extended_tip|identifier"
+msgid "Enter a unique and unambiguous identifier for the document."
+msgstr "为文档输入一个唯一且不会被混淆的标识符。"
+
+msgctxt "descriptioninfopage|extended_tip|keywords"
+msgid ""
+"Enter the words that you want to use to index the content of your document. "
+"Keywords must be separated by commas. A keyword can contain white space "
+"characters or semicolons."
+msgstr ""
+"输入用于索引文档内容的字词。关键字之间必须用逗号隔开。关键字可以包含空白字符"
+"或分号。"
+
+msgctxt "descriptioninfopage|extended_tip|publisher"
+msgid "Enter the name of the entity that is making the document available."
+msgstr "输入将文档公之于众、出版的实体名称。"
+
+msgctxt "descriptioninfopage|extended_tip|relation"
+msgid "Enter information about a resource related to the document."
+msgstr "输入与文档相关的某一资源的信息。"
+
+msgctxt "descriptioninfopage|extended_tip|rights"
+msgid ""
+"Enter information about intellectual property rights associated with the "
+"document."
+msgstr "输入和文档关联的知识产权信息。"
+
+msgctxt "descriptioninfopage|extended_tip|source"
+msgid ""
+"Enter information about other resources from which the document is derived."
+msgstr "如文档是从其他资源衍生，输入这些资源的相关信息。"
+
+msgctxt "descriptioninfopage|extended_tip|subject"
+msgid ""
+"Enter a subject for the document. You can use a subject to group documents "
+"with similar contents."
+msgstr "输入文档的主题。使用文档主题可以将内容相近的文档分为一组。"
+
+msgctxt "descriptioninfopage|extended_tip|title"
+msgid "Enter a title for the document."
+msgstr "输入文档的标题。"
+
+msgctxt "descriptioninfopage|extended_tip|type"
+msgid "Enter information about the category or format of the document."
+msgstr "输入文档的种类或格式信息。"
+
+msgctxt "descriptioninfopage|label27"
+msgid "_Title:"
+msgstr "标题(_T):"
+
+msgctxt "descriptioninfopage|label28"
+msgid "_Subject:"
+msgstr "主题(_S):"
+
+msgctxt "descriptioninfopage|label29"
+msgid "_Keywords:"
+msgstr "关键字(_K):"
+
+msgctxt "descriptioninfopage|label30"
+msgid "_Comments:"
+msgstr "批注(_C):"
+
+msgctxt "descriptioninfopage|label31"
+msgid "Co_ntributor:"
+msgstr "贡献者(_N):"
+
+msgctxt "descriptioninfopage|label32"
+msgid "Co_verage:"
+msgstr "范围(_V):"
+
+msgctxt "descriptioninfopage|label37"
+msgid "_Identifier:"
+msgstr "识别符(_I):"
+
+msgctxt "descriptioninfopage|label39"
+msgid "_Publisher:"
+msgstr "出版社(_P):"
+
+msgctxt "descriptioninfopage|label40"
+msgid "R_elation:"
+msgstr "关系(_E):"
+
+msgctxt "descriptioninfopage|label41"
+msgid "Ri_ghts:"
+msgstr "权利(_G):"
+
+msgctxt "descriptioninfopage|label42"
+msgid "So_urce:"
+msgstr "来源(_U):"
+
+msgctxt "descriptioninfopage|label45"
+msgid "T_ype:"
+msgstr "类别(_Y):"
+
+msgctxt "developmenttool|back"
+msgid "Back"
+msgstr "返回"
+
+msgctxt "developmenttool|classname"
+msgid "Class name:"
+msgstr "类名称:"
+
+msgctxt "developmenttool|dom_current_selection_toggle"
+msgid "Current Selection"
+msgstr "当前选中内容"
+
+msgctxt "developmenttool|dom_current_selection_toggle-tooltip"
+msgid "Current Selection In Document"
+msgstr "在当前文档中选中的内容"
+
+msgctxt "developmenttool|dom_refresh_button"
+msgid "Refresh"
+msgstr "刷新"
+
+msgctxt "developmenttool|dom_refresh_button-tooltip"
+msgid "Refresh Document Model Tree View"
+msgstr "刷新文档的树状模型视图"
+
+msgctxt "developmenttool|implementation_class"
+msgid "Implementation Class"
+msgstr "实现类"
+
+msgctxt "developmenttool|info"
+msgid "Info"
+msgstr "信息"
+
+msgctxt "developmenttool|inspect"
+msgid "Inspect"
+msgstr "审查"
+
+msgctxt "developmenttool|interfaces"
+msgid "Interfaces"
+msgstr "接口"
+
+msgctxt "developmenttool|method"
+msgid "Method"
+msgstr "方法"
+
+msgctxt "developmenttool|methods"
+msgid "Methods"
+msgstr "方法"
+
+msgctxt "developmenttool|name"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "developmenttool|object"
+msgid "Object"
+msgstr "对象"
+
+msgctxt "developmenttool|parameters"
+msgid "Parameters"
+msgstr "参数"
+
+msgctxt "developmenttool|properties"
+msgid "Properties"
+msgstr "属性"
+
+msgctxt "developmenttool|refresh"
+msgid "Refresh"
+msgstr "刷新"
+
+msgctxt "developmenttool|returntype"
+msgid "Return Type"
+msgstr "返回值类型"
+
+msgctxt "developmenttool|services"
+msgid "Services"
+msgstr "服务"
+
+msgctxt "developmenttool|tooltip-back"
+msgid "Back"
+msgstr "返回"
+
+msgctxt "developmenttool|tooltip-inspect"
+msgid "Inspect"
+msgstr "审查"
+
+msgctxt "developmenttool|tooltip-refresh"
+msgid "Refresh"
+msgstr "刷新"
+
+msgctxt "developmenttool|type"
+msgid "Type"
+msgstr "类型"
+
+msgctxt "developmenttool|value"
+msgid "Value"
+msgstr "值"
+
+msgctxt "devtoolsmenu|inspect"
+msgid "Inspect"
+msgstr "审查"
+
+msgctxt "documentfontspage|embedAsianScriptFonts"
+msgid "_Asian fonts"
+msgstr "亚洲字体(_A)"
+
+msgctxt "documentfontspage|embedComplexScriptFonts"
+msgid "_Complex fonts"
+msgstr "复杂字体(_C)"
+
+msgctxt "documentfontspage|embedFonts"
+msgid "_Embed fonts in the document"
+msgstr "在该文档中嵌入字体 (_E)"
+
+msgctxt "documentfontspage|embedLatinScriptFonts"
+msgid "_Latin fonts"
+msgstr "拉丁字体(_L)"
+
+msgctxt "documentfontspage|embedUsedFonts"
+msgid "_Only embed fonts that are used in documents"
+msgstr "只嵌入文件中用到的字体(_O)"
+
+msgctxt "documentfontspage|extended_tip|DocumentFontsPage"
+msgid "Embed document fonts in the current file."
+msgstr "当前文件中嵌入文档字体。"
+
+msgctxt "documentfontspage|extended_tip|embedFonts"
+msgid ""
+"Mark this box to embed document fonts into the document file, for "
+"portability between different computer systems."
+msgstr ""
+"选中此项可将文档字体嵌入到文档文件中，以实现不同计算机系统之间的可移植性。"
+
+msgctxt "documentfontspage|fontEmbeddingLabel"
+msgid "Font Embedding"
+msgstr "字体内嵌"
+
+msgctxt "documentfontspage|fontScriptFrameLabel"
+msgid "Font scripts to embed"
+msgstr "要嵌入的字体语言"
+
+msgctxt "documentinfopage|btnShowLocation"
+msgid "Open"
+msgstr "打开"
+
+msgctxt "documentinfopage|changepass"
+msgid "Change _Password"
+msgstr "更改密码(_P)"
+
+msgctxt "documentinfopage|extended_tip|DocumentInfoPage"
+msgid "Contains basic information about the current file."
+msgstr "含有当前文件的基本信息。"
+
+msgctxt "documentinfopage|extended_tip|nameed"
+msgid "Displays the file name."
+msgstr "显示文件名。"
+
+msgctxt "documentinfopage|extended_tip|reset"
+msgid ""
+"Resets the editing time to zero, the creation date to the current date and "
+"time, and the version number to 1. The modification and printing dates are "
+"also deleted."
+msgstr ""
+"将编辑时间重置为零，创建日期设为当前日期与时间，版本号设为 1，并删除修改日期"
+"和打印日期。"
+
+msgctxt "documentinfopage|extended_tip|userdatacb"
+msgid ""
+"Saves the user's full name with the file. You can edit the name by choosing "
+"Tools - Options - %PRODUCTNAME - User Data."
+msgstr ""
+"在文件中保存用户的全名。可以通过选择「工具 - 选项 - %PRODUCTNAME -  用户数"
+"据」来编辑该名称。"
+
+msgctxt "documentinfopage|image-preferred-dpi-checkbutton"
+msgid "Preferred resolution for images:"
+msgstr "图像的偏好分辨率:"
+
+msgctxt "documentinfopage|image-preferred-ppi-unit"
+msgid "ppi"
+msgstr "像素/英寸 (ppi)"
+
+msgctxt "documentinfopage|label11"
+msgid "_Size:"
+msgstr "大小(_S):"
+
+msgctxt "documentinfopage|label13"
+msgid "_Created:"
+msgstr "创建(_C):"
+
+msgctxt "documentinfopage|label14"
+msgid "_Modified:"
+msgstr "修改(_M):"
+
+msgctxt "documentinfopage|label15"
+msgid "_Digitally signed:"
+msgstr "数字签名(_D):"
+
+msgctxt "documentinfopage|label16"
+msgid "Last pri_nted:"
+msgstr "上次打印(_N):"
+
+msgctxt "documentinfopage|label17"
+msgid "Total _editing time:"
+msgstr "总编辑时间(_E):"
+
+msgctxt "documentinfopage|label18"
+msgid "Re_vision number:"
+msgstr "修订次数(_V):"
+
+msgctxt "documentinfopage|label7"
+msgid "_Type:"
+msgstr "类型(_T):"
+
+msgctxt "documentinfopage|label8"
+msgid "_Location:"
+msgstr "位置(_L):"
+
+msgctxt "documentinfopage|reset"
+msgid "Reset Properties"
+msgstr "重置属性"
+
+msgctxt "documentinfopage|showsigned"
+msgid "Multiply signed document"
+msgstr "多重签名的文档"
+
+msgctxt "documentinfopage|showsize"
+msgid "unknown"
+msgstr "未知"
+
+msgctxt "documentinfopage|signature"
+msgid "Di_gital Signatures..."
+msgstr "数字签名(_G)..."
+
+msgctxt "documentinfopage|templateft"
+msgid "Template:"
+msgstr "模板:"
+
+msgctxt "documentinfopage|thumbnailsavecb"
+msgid "Save preview image with this document"
+msgstr "在本文档中保存预览图像"
+
+msgctxt "documentinfopage|userdatacb"
+msgid "_Apply user data"
+msgstr "应用用户数据(_A)"
+
+msgctxt "documentpropertiesdialog|DocumentPropertiesDialog"
+msgid "Properties of “%1”"
+msgstr "「%1」的属性"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid "Are you sure you want to edit the document?"
+msgstr "您确定想要编辑该文档吗？"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid "Confirm editing of document"
+msgstr "确认编辑文档"
+
+msgctxt "editdocumentdialog|EditDocumentDialog"
+msgid ""
+"The original file can be signed without editing the document. Existing "
+"signatures on the document will be lost in case of saving an edited version."
+msgstr ""
+"原始文档可以不经过编辑而直接对其进行签名。如果对该文档编辑之后再保存，文档中"
+"现有的签名信息将会丢失。"
+
+msgctxt "editdocumentdialog|cancel"
+msgid "Cancel"
+msgstr "取消"
+
+msgctxt "editdocumentdialog|edit"
+msgid "Edit Document"
+msgstr "编辑文档"
+
+msgctxt "editdurationdialog|EditDurationDialog"
+msgid "Edit Duration"
+msgstr "编辑持续时间"
+
+msgctxt "editdurationdialog|label"
+msgid "_Months:"
+msgstr "月(_M):"
+
+msgctxt "editdurationdialog|label1"
+msgid "_Years:"
+msgstr "年(_Y):"
+
+msgctxt "editdurationdialog|label2"
+msgid "Duration"
+msgstr "持续时间"
+
+msgctxt "editdurationdialog|label3"
+msgid "_Days:"
+msgstr "天(_D):"
+
+msgctxt "editdurationdialog|label4"
+msgid "H_ours:"
+msgstr "小时(_O):"
+
+msgctxt "editdurationdialog|label5"
+msgid "Min_utes:"
+msgstr "分(_U):"
+
+msgctxt "editdurationdialog|label6"
+msgid "_Seconds:"
+msgstr "秒(_S):"
+
+msgctxt "editdurationdialog|label7"
+msgid "Millise_conds:"
+msgstr "毫秒(_C):"
+
+msgctxt "editdurationdialog|negative"
+msgid "_Negative"
+msgstr "负数(_N)"
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid "%PRODUCTNAME was unable to find a working email configuration."
+msgstr "%PRODUCTNAME 无法找到可用的电子邮件配置。"
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid "No email configuration"
+msgstr "无电子邮件配置"
+
+msgctxt "errorfindemaildialog|ErrorFindEmailDialog"
+msgid ""
+"Please save this document locally instead and attach it from within your "
+"email client."
+msgstr "请在本地保存该文档，然后在电子邮件客户端中以添加附件的方式附加它。"
+
+msgctxt "extended_tip|OptPrintPage"
+msgid "Specifies the print setting options."
+msgstr "指定打印设置选项。"
+
+msgctxt "extended_tip|converttogray"
+msgid "Specifies that all colors are printed only as grayscale."
+msgstr "表明所有的颜色将以「灰度」进行打印。"
+
+msgctxt "extended_tip|file"
+msgid ""
+"Specifies whether the print settings apply to direct printing or to printing "
+"to a file."
+msgstr "指定当前的打印设置是针对「直接打印」，还是针对「打印为文件」。"
+
+msgctxt "extended_tip|frame2"
+msgid "Defines which warnings appear before printing begins."
+msgstr "指定在打印开始前，哪些类型的打印机警告将被显示。"
+
+msgctxt "extended_tip|paperorient"
+msgid ""
+"Mark this check box if you need a certain paper orientation for printing the "
+"current document."
+msgstr "如果打印当前文档时需要特定的纸张方向，请选中此复选框。"
+
+msgctxt "extended_tip|papersize"
+msgid ""
+"Mark this check box if a certain paper size is needed for printing the "
+"current document."
+msgstr "如果打印当前文档需要特定的纸张大小，请选中本复选框。"
+
+msgctxt "extended_tip|printer"
+msgid ""
+"Specifies whether the print settings apply to direct printing or to printing "
+"to a file."
+msgstr "指定当前的打印设置是针对「直接打印」，还是针对「打印为文件」。"
+
+msgctxt "extended_tip|reducebitmap"
+msgid ""
+"Specifies that bitmaps are printed with reduced quality. The resolution can "
+"only be reduced and not increased."
+msgstr "指定是否在打印时降低位图的质量。位图的分辨率只能降低，而不能提升。"
+
+msgctxt "extended_tip|reducebitmapdpi"
+msgid ""
+"Specifies the maximum print quality in dpi. The resolution can only be "
+"reduced and not increased."
+msgstr "指定以 dpi 为单位的最高打印质量。分辨率只会被降低，而不能提升。"
+
+msgctxt "extended_tip|reducebitmapnormal"
+msgid ""
+"High print quality corresponds to a resolution of 300dpi. Normal print "
+"quality corresponds to a resolution of 200dpi. "
+msgstr ""
+"高质量打印是指使用 300dpi 分辨率进行打印。普通质量打印是指使用 200dpi 分辨率"
+"进行打印。"
+
+msgctxt "extended_tip|reducebitmapoptimal"
+msgid ""
+"High print quality corresponds to a resolution of 300dpi. Normal print "
+"quality corresponds to a resolution of 200dpi. "
+msgstr ""
+"高质量打印是指使用 300dpi 分辨率进行打印。普通质量打印是指使用 200dpi 分辨率"
+"进行打印。"
+
+msgctxt "extended_tip|reducebitmapresol"
+msgid ""
+"Specifies the maximum print quality in dpi. The resolution can only be "
+"reduced and not increased."
+msgstr "指定以 dpi 为单位的最高打印质量。分辨率只会被降低，而不能提升。"
+
+msgctxt "extended_tip|reducebitmaptrans"
+msgid ""
+"If this field is marked, the reduction in print quality for bitmaps also "
+"applies to the transparent areas of objects."
+msgstr ""
+"如果启用该选项，则降低位图打印质量的设置将同样被应用到对象透明区域的打印上。"
+
+msgctxt "extended_tip|reducegrad"
+msgid "If this field is marked, gradients are printed with reduced quality."
+msgstr "如果启用该选项，则「渐变」效果在打印时将降低质量。"
+
+msgctxt "extended_tip|reducegradcolor"
+msgid ""
+"Specifies that gradients are only printed in a single intermediate color."
+msgstr "表明渐变效果将被打印为单一的中间色。"
+
+msgctxt "extended_tip|reducegradstep"
+msgid "Specifies the maximum number of gradient stripes for printing."
+msgstr "指定打印时使用的最多渐变条纹数。"
+
+msgctxt "extended_tip|reducegradstripes"
+msgid "Specifies the maximum number of gradient stripes for printing."
+msgstr "指定打印时使用的最多渐变条纹数。"
+
+msgctxt "extended_tip|reducetrans"
+msgid ""
+"If you mark this field the transparent objects will be printed like normal, "
+"non-transparent objects, depending on your selection in the following two "
+"option buttons."
+msgstr ""
+"如果选中了此字段，透明对象将像普通的不透明对象那样打印，取决于您在下面两个单"
+"选按钮中的选择。"
+
+msgctxt "extended_tip|reducetransauto"
+msgid ""
+"Specifies that the transparency is only printed if the transparent area "
+"covers less than a quarter of the entire page."
+msgstr "该选项指明: 只有透明区域占据了整个页面四分之一的区域时，才打印透明。"
+
+msgctxt "extended_tip|reducetransnone"
+msgid "With this option transparency is never printed."
+msgstr "该选项指明: 永远不打印透明。"
+
+msgctxt "extended_tip|trans"
+msgid ""
+"Mark this check box if you always want to be warned if transparent objects "
+"are contained in the document."
+msgstr "如果希望在文档含有透明对象时收到警告，请选中此复选框。"
+
+msgctxt "floatingrecord|FloatingRecord"
+msgid "Record Macro"
+msgstr "录制宏"
+
+msgctxt "helpbookmarkpage|display"
+msgid "_Display"
+msgstr "显示(_D)"
+
+msgctxt "helpbookmarkpage|label1"
+msgid "_Bookmarks"
+msgstr "书签(_B)"
+
+msgctxt "helpcontrol|bookmarks"
+msgid "Bookmarks"
+msgstr "书签"
+
+msgctxt "helpcontrol|contents"
+msgid "Contents"
+msgstr "内容"
+
+msgctxt "helpcontrol|find"
+msgid "Find"
+msgstr "查找"
+
+msgctxt "helpcontrol|index"
+msgid "Index"
+msgstr "索引"
+
+msgctxt "helpindexpage|display"
+msgid "_Display"
+msgstr "显示(_D)"
+
+msgctxt "helpindexpage|label1"
+msgid "_Search Term"
+msgstr "搜索词(_S)"
+
+msgctxt "helpmanual|builtin"
+msgid "Learn more about installing the built-in help"
+msgstr "了解更多关于安装软件内置帮助的信息"
+
+msgctxt "helpmanual|hidedialog"
+msgid "Do not show this dialog again"
+msgstr "不再显示此对话框"
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid "%PRODUCTNAME Help Not Installed"
+msgstr "%PRODUCTNAME 帮助文档没有安装"
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid ""
+"The %PRODUCTNAME built-in help for current UI language ($UILOCALE) is not "
+"installed on your computer."
+msgstr ""
+"您的计算机中没有安装当前用户界面语言 ($UILOCALE) 的 %PRODUCTNAME 内置帮助文"
+"件。"
+
+msgctxt "helpmanual|onlinehelpmanual"
+msgid ""
+"You may either install it from our website or your system’s repositories, or "
+"read an online version."
+msgstr "您可以从我们网站或您操作系统的软件源安装，也可以阅读在线帮助。"
+
+msgctxt "helpmanual|website"
+msgid "Read Help Online"
+msgstr "阅读在线帮助"
+
+msgctxt "helpsearchpage|completewords"
+msgid "_Complete words only"
+msgstr "仅完整单词(_C)"
+
+msgctxt "helpsearchpage|display"
+msgid "_Display"
+msgstr "显示(_D)"
+
+msgctxt "helpsearchpage|find"
+msgid "_Find"
+msgstr "查找(_F)"
+
+msgctxt "helpsearchpage|headings"
+msgid "Find in _headings only"
+msgstr "仅在标题中查找(_H)"
+
+msgctxt "helpsearchpage|label1"
+msgid "_Search term"
+msgstr "搜索词(_S)"
+
+msgctxt "helpwindow|backward|tooltip_text"
+msgid "Previous Page"
+msgstr "上一页"
+
+msgctxt "helpwindow|bookmarks|tooltip_text"
+msgid "Add to Bookmarks"
+msgstr "添加到书签"
+
+msgctxt "helpwindow|forward|tooltip_text"
+msgid "Next Page"
+msgstr "下一页"
+
+msgctxt "helpwindow|print|tooltip_text"
+msgid "Print"
+msgstr "打印"
+
+msgctxt "helpwindow|searchdialog|tooltip_text"
+msgid "Find on this Page"
+msgstr "在本页面中查找"
+
+msgctxt "helpwindow|start|tooltip_text"
+msgid "First Page"
+msgstr "首页"
+
+msgctxt "infobar|close|tooltip_text"
+msgid "Close Infobar"
+msgstr "关闭信息提示栏"
+
+msgctxt "inputdialog|label"
+msgid "Height:"
+msgstr "高度:"
+
+msgctxt "licensedialog|LicenseDialog"
+msgid "Licensing and Legal information"
+msgstr "许可证和法律信息"
+
+msgctxt "licensedialog|label"
+msgid ""
+"%PRODUCTNAME is made available subject to the terms of the Mozilla Public "
+"License, v. 2.0. A copy of the MPL can be obtained at http://mozilla.org/MPL/"
+"2.0/.\n"
+"\n"
+"Third Party Code Additional copyright notices and license terms applicable "
+"to portions of the Software are set forth in the LICENSE.html file; choose "
+"Show License to see exact details in English.\n"
+"\n"
+"All trademarks and registered trademarks mentioned herein are the property "
+"of their respective owners.\n"
+"\n"
+"Copyright © 2000–2026 LibreOffice contributors. All rights reserved.\n"
+"\n"
+"This product was created by %OOOVENDOR, based on OpenOffice.org, which is "
+"Copyright 2000, 2011 Oracle and/or its affiliates. %OOOVENDOR acknowledges "
+"all community members, please see http://www.libreoffice.org/ for more "
+"details."
+msgstr ""
+"%PRODUCTNAME 采用 Mozilla Public License v2.0 发布，MPL 许可协议的副本可以在 "
+"http://mozilla.org/MPL/2.0/ 找到。\n"
+"\n"
+"我们使用的第三方代码附加版权申明和许可协议可以在 LICENSE.html 文件中找到；选"
+"择「显示许可证」可以查看详细的英文表述。\n"
+"\n"
+"此项目提及的所有商标和注册商标均为各自商标所有人的财产。\n"
+"\n"
+"版权所有 © 2000–2026 LibreOffice 的贡献者。保留所有权利。\n"
+"\n"
+"本软件由 %OOOVENDOR 在 OpenOffice.org 基础上开发，版权所有 2000, 2011 Oracle "
+"及其关联方。%OOOVENDOR 谨向所有社区成员致谢，详见 https://"
+"www.libreoffice.org/。"
+
+msgctxt "licensedialog|show"
+msgid "_Show License"
+msgstr "显示许可证(_S)"
+
+msgctxt "linefragment|SFX_ST_EDIT"
+msgid "..."
+msgstr "..."
+
+msgctxt "linefragment|STR_SFX_REMOVE_PROPERTY"
+msgid "Remove Property"
+msgstr "删除属性"
+
+msgctxt "linefragment|date"
+msgid "Date"
+msgstr "日期"
+
+msgctxt "linefragment|no"
+msgid "No"
+msgstr "否"
+
+msgctxt "linefragment|yes"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "linkeditdialog|extended_tip|app"
+msgid ""
+"Lists the application that last saved the source file. The office suite "
+"applications have the server name soffice."
+msgstr ""
+"列出上次保存源文件的应用程序。本办公应用程序的服务器名称为「soffice」。"
+
+msgctxt "linkeditdialog|extended_tip|category"
+msgid ""
+"Lists the section or object that the link refers to in the source file. If "
+"you want, you can enter a new section or object here."
+msgstr "列出链接引用的源文件段落或对象。如果需要，可以在此输入新的段落或对象。"
+
+msgctxt "linkeditdialog|extended_tip|file"
+msgid ""
+"Path to the source file. Relative paths must be expressed by full URI, for "
+"example, with file://."
+msgstr "到源文件的路径。相对路径必须表示为完整 URI，例如包含 file://。"
+
+msgctxt "linkeditdialog|label1"
+msgid "Modify Link"
+msgstr "修改链接"
+
+msgctxt "linkeditdialog|label2"
+msgid "_Application:"
+msgstr "应用程序(_A):"
+
+msgctxt "linkeditdialog|label3"
+msgid "_File:"
+msgstr "文件(_F):"
+
+msgctxt "linkeditdialog|label4"
+msgid "_Category:"
+msgstr "分类(_C):"
+
+msgctxt "linkeditdialog|title"
+msgid "Modify DDE Link"
+msgstr "修改 DDE 链接"
+
+msgctxt "loadtemplatedialog|LoadTemplateDialog"
+msgid "New"
+msgstr "新建"
+
+msgctxt "loadtemplatedialog|alttitle"
+msgid "Load Styles from Template"
+msgstr "从模板中加载样式"
+
+msgctxt "loadtemplatedialog|extended_tip|LoadTemplateDialog"
+msgid ""
+"Imports formatting styles from another document or template into the current "
+"document."
+msgstr "将其他文档或模板的格式样式导入到当前文档中。"
+
+msgctxt "loadtemplatedialog|extended_tip|categories"
+msgid ""
+"Lists the available template categories. Click a category to view its "
+"contents in the Templates list."
+msgstr "列出可用的模板类别。点击某类别，在「模板」列表中查看其内容。"
+
+msgctxt "loadtemplatedialog|extended_tip|expander"
+msgid "Shows or hides a preview of a selected template."
+msgstr "显示或隐藏选中模板的预览。"
+
+msgctxt "loadtemplatedialog|extended_tip|frame"
+msgid ""
+"Loads the frame styles from the selected document into the current document."
+msgstr "将选中文档的框架样式加载到当前文档中。"
+
+msgctxt "loadtemplatedialog|extended_tip|fromfile"
+msgid ""
+"Locate the file containing the styles that you want to load, and then click "
+"Open."
+msgstr "找到含有要加载样式的文档，然后点击「打开」。"
+
+msgctxt "loadtemplatedialog|extended_tip|numbering"
+msgid ""
+"Loads the list styles from the selected document into the current document."
+msgstr "将选中文档的列表样式加载到当前文档中。"
+
+msgctxt "loadtemplatedialog|extended_tip|overwrite"
+msgid ""
+"Replaces styles in the current document that have the same name as the "
+"styles you are loading."
+msgstr "用加载的样式替换当前文档中具有相同名称的样式。"
+
+msgctxt "loadtemplatedialog|extended_tip|pages"
+msgid ""
+"Loads the page styles from the selected document into the current document."
+msgstr "将选中文档的页面样式加载到当前文档中。"
+
+msgctxt "loadtemplatedialog|extended_tip|templates"
+msgid "Lists the available templates for the selected category."
+msgstr "列出所选类别的可用模板。"
+
+msgctxt "loadtemplatedialog|extended_tip|text"
+msgid ""
+"Loads the paragraph and the character styles from the selected document into "
+"the current document."
+msgstr "将选中文档的段落样式和字符样式加载到当前文档中。"
+
+msgctxt "loadtemplatedialog|frame"
+msgid "_Frame"
+msgstr "框架(_F)"
+
+msgctxt "loadtemplatedialog|frame|tooltip_text"
+msgid "Copy frame styles to current document."
+msgstr "将框架格式复制到当前文档中。"
+
+msgctxt "loadtemplatedialog|fromfile"
+msgid "From File..."
+msgstr "从文件..."
+
+msgctxt "loadtemplatedialog|fromfile|tooltip_text"
+msgid "Copy styles from selected external document to current document."
+msgstr "从选中的外部文档中将样式复制到当前文档。"
+
+msgctxt "loadtemplatedialog|label1"
+msgid "Categories"
+msgstr "类别"
+
+msgctxt "loadtemplatedialog|label2"
+msgid "Templates"
+msgstr "模板"
+
+msgctxt "loadtemplatedialog|label2|tooltip_text"
+msgid "Templates in the selected category"
+msgstr "所选类别中的模板"
+
+msgctxt "loadtemplatedialog|label3"
+msgid "Pre_view"
+msgstr "预览(_V)"
+
+msgctxt "loadtemplatedialog|numbering"
+msgid "_List"
+msgstr "列表(_L)"
+
+msgctxt "loadtemplatedialog|numbering|tooltip_text"
+msgid "Copy list styles to current document."
+msgstr "将列表格式复制到当前文档中。"
+
+msgctxt "loadtemplatedialog|overwrite"
+msgid "_Overwrite"
+msgstr "覆盖(_O)"
+
+msgctxt "loadtemplatedialog|overwrite|tooltip_text"
+msgid "Overwrite styles with same name"
+msgstr "覆盖同名样式"
+
+msgctxt "loadtemplatedialog|pages"
+msgid "Pa_ge"
+msgstr "页面(_G)"
+
+msgctxt "loadtemplatedialog|pages|tooltip_text"
+msgid "Copy page styles to current document."
+msgstr "将页面格式复制到当前文档中。"
+
+msgctxt "loadtemplatedialog|text"
+msgid "_Paragraph and Character"
+msgstr "段落和字符(_P)"
+
+msgctxt "loadtemplatedialog|text|tooltip_text"
+msgid "Copy paragraph and character styles to current document."
+msgstr "将段落格式和字符格式复制到当前文档中。"
+
+msgctxt "managestylepage|autoupdate"
+msgid "_Automatic update from document"
+msgstr "自动随文档更新(_A)"
+
+msgctxt "managestylepage|autoupdate|tooltip_text"
+msgid ""
+"Any paragraph formatting changes in the document to a paragraph with this "
+"style are applied automatically to modify the paragraph style."
+msgstr ""
+"任何对于文档中使用此段落样式的段落所做的格式改动，都会自动对段落样式做同样的"
+"修改。"
+
+msgctxt "managestylepage|categoryft"
+msgid "_Category:"
+msgstr "类别(_C):"
+
+msgctxt "managestylepage|editlinkstyle"
+msgid "Edit Style"
+msgstr "编辑样式"
+
+msgctxt "managestylepage|editprops"
+msgid "Edit"
+msgstr "编辑"
+
+msgctxt "managestylepage|editprops"
+msgid "Edit style properties as interactive chips"
+msgstr "用交互式属性片的方式编辑样式属性"
+
+msgctxt "managestylepage|editstyle"
+msgid "Edit Style"
+msgstr "编辑样式"
+
+msgctxt "managestylepage|extended_tip|autoupdate"
+msgid ""
+"Updates the style when you apply direct formatting to a paragraph using this "
+"style in your document. The formatting of all paragraphs using this style is "
+"automatically updated."
+msgstr ""
+"当您对文档中使用此样式的段落应用直接格式时，更新样式。使用此样式的所有段落会"
+"被自动更新。"
+
+msgctxt "managestylepage|extended_tip|category"
+msgid ""
+"Displays the category for the current style. If you are creating or "
+"modifying a new style, select 'Custom Style' from the list."
+msgstr ""
+"显示当前样式的类别。如果您是在新建样式或修改新建的样式，请从列表中选择「自定"
+"义样式」。"
+
+msgctxt "managestylepage|extended_tip|editlinkstyle"
+msgid "Edit the properties of the parent style."
+msgstr "编辑亲代样式的属性。"
+
+msgctxt "managestylepage|extended_tip|editstyle"
+msgid "Edit the properties of the next style."
+msgstr "编辑下一个样式的属性。"
+
+msgctxt "managestylepage|extended_tip|linkedwith"
+msgid ""
+"Select an existing style (or - None -) to provide its definitions to the "
+"current style. Use the other tabs to modify the inherited style."
+msgstr ""
+"在现有样式中选择一种（或选择「- 无 -」），为当前样式提供各种属性的定义。在其"
+"他选项卡处可修改所继承的样式。"
+
+msgctxt "managestylepage|extended_tip|name"
+msgid "Enter a name for the style."
+msgstr "输入样式的名称。"
+
+msgctxt "managestylepage|extended_tip|nextstyle"
+msgid ""
+"Select an existing style that you want to follow the current style in your "
+"document. For paragraph styles, the next style is applied to an empty "
+"paragraph that is created when you press Enter at the end of an existing "
+"paragraph. For page styles, the next style is applied when a new page is "
+"created."
+msgstr ""
+"在现有样式中选择一种，作为文档中承接当前样式的下一个样式。对于段落样式，当您"
+"在已有的段落末尾处按回车键时，所选的下一个样式将应用于新建的空段落。对于页面"
+"样式，所选的下一个样式将在新建一页时应用。"
+
+msgctxt "managestylepage|label1"
+msgid "Style"
+msgstr "样式"
+
+msgctxt "managestylepage|label2"
+msgid "Contains"
+msgstr "包含"
+
+msgctxt "managestylepage|linkedwithft"
+msgid "Inherit from:"
+msgstr "继承自:"
+
+msgctxt "managestylepage|nameft"
+msgid "_Name:"
+msgstr "名称(_N):"
+
+msgctxt "managestylepage|nextstyleft"
+msgid "Ne_xt style:"
+msgstr "下一个样式(_X):"
+
+msgctxt "managestylepage|viewprops"
+msgid "View"
+msgstr "查看"
+
+msgctxt "managestylepage|viewprops"
+msgid "View style properties as description text"
+msgstr "通过描述性文字查看样式属性"
+
+msgctxt "menuassignpage|contentslabel"
+msgid "_Redaction Targets"
+msgstr "遮盖目标(_R)"
+
+msgctxt "newstyle|CreateStyleDialog"
+msgid "New Style from Selection"
+msgstr "根据选中内容新建样式"
+
+msgctxt "newstyle|categorylabel"
+msgid "Custom styles for current document"
+msgstr "为当前文档添加自定义样式"
+
+msgctxt "newstyle|label1"
+msgid "Enter new style name:"
+msgstr "输入新的样式名称:"
+
+msgctxt "newstyle|stylename-atkobject"
+msgid "Style name"
+msgstr "样式名称"
+
+msgctxt "newstyle|styles-atkobject"
+msgid "Custom styles for selected category"
+msgstr "为所选类别添加自定义样式"
+
+msgctxt "notebookbar|label9"
+msgid "File"
+msgstr "文件"
+
+msgctxt "optprintpage|converttogray"
+msgid "Con_vert colors to grayscale"
+msgstr "彩色转换成灰度(_V)"
+
+msgctxt "optprintpage|file"
+msgid "Print to _file"
+msgstr "打印成文件(_F)"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Bitmaps"
+msgstr "简化位图"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Gradient"
+msgstr "简化渐变"
+
+msgctxt "optprintpage|label1"
+msgid "Reduce Transparency"
+msgstr "简化透明度"
+
+msgctxt "optprintpage|label2"
+msgid "Warnings"
+msgstr "警告"
+
+msgctxt "optprintpage|label4"
+msgid "Defaults"
+msgstr "默认"
+
+msgctxt "optprintpage|label4"
+msgid "Settings for"
+msgstr "设置应用于"
+
+msgctxt "optprintpage|paperorient"
+msgid "Pap_er orientation"
+msgstr "纸张方向(_E)"
+
+msgctxt "optprintpage|papersize"
+msgid "P_aper size"
+msgstr "纸张大小(_A)"
+
+msgctxt "optprintpage|printer"
+msgid "_Printer"
+msgstr "打印机(_P)"
+
+msgctxt "optprintpage|reducebitmap"
+msgid "Reduce _bitmaps"
+msgstr "简化位图(_B)"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "150 DPI (Fax)"
+msgstr "150 DPI (传真)"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "200 DPI (default)"
+msgstr "200 DPI (默认)"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "300 DPI"
+msgstr "300 DPI"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "600 DPI"
+msgstr "600 DPI"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "72 DPI"
+msgstr "72 DPI"
+
+msgctxt "optprintpage|reducebitmapdpi"
+msgid "96 DPI"
+msgstr "96 DPI"
+
+msgctxt "optprintpage|reducebitmapnormal"
+msgid "N_ormal print quality"
+msgstr "普通质量打印(_O)"
+
+msgctxt "optprintpage|reducebitmapoptimal"
+msgid "_High print quality"
+msgstr "高质量打印(_H)"
+
+msgctxt "optprintpage|reducebitmapresol"
+msgid "Reso_lution:"
+msgstr "分辨率(_L):"
+
+msgctxt "optprintpage|reducebitmaptrans"
+msgid "Include transparent objects"
+msgstr "包括透明对象"
+
+msgctxt "optprintpage|reducegrad"
+msgid "Reduce _gradient"
+msgstr "简化渐变(_G)"
+
+msgctxt "optprintpage|reducegradcolor"
+msgid "Intermediate _color"
+msgstr "中间色(_C)"
+
+msgctxt "optprintpage|reducegradstripes"
+msgid "Gradient _stripes:"
+msgstr "渐变条纹(_S):"
+
+msgctxt "optprintpage|reducetrans"
+msgid "_Reduce transparency"
+msgstr "简化透明度(_R)"
+
+msgctxt "optprintpage|reducetransauto"
+msgid "Auto_matically"
+msgstr "自动(_M)"
+
+msgctxt "optprintpage|reducetransnone"
+msgid "_No transparency"
+msgstr "不透明(_N)"
+
+msgctxt "optprintpage|trans"
+msgid "_Transparency"
+msgstr "透明(_T)"
+
+msgctxt "panel|SFX_STR_SIDEBAR_MORE_OPTIONS"
+msgid "More Options"
+msgstr "更多选项"
+
+msgctxt "password|PasswordDialog"
+msgid "Enter Password"
+msgstr "输入密码"
+
+msgctxt "password|confirm1ft"
+msgid "Confirm:"
+msgstr "确认:"
+
+msgctxt "password|confirm2ft"
+msgid "Confirm:"
+msgstr "确认:"
+
+msgctxt "password|extended_tip|confirm1ed"
+msgid "Re-enter the password."
+msgstr "重新输入密码。"
+
+msgctxt "password|extended_tip|confirm2ed"
+msgid "Re-enter the password."
+msgstr "重新输入密码。"
+
+msgctxt "password|extended_tip|pass1ed"
+msgid "Type a password. A password is case sensitive."
+msgstr "请输入密码。密码区分大小写。"
+
+msgctxt "password|extended_tip|pass2ed"
+msgid "Type a password. A password is case sensitive."
+msgstr "请输入密码。密码区分大小写。"
+
+msgctxt "password|extended_tip|togglebt1"
+msgid "Show or hide password characters"
+msgstr "显示或隐藏密码字符"
+
+msgctxt "password|extended_tip|togglebt2"
+msgid "Show or hide password characters"
+msgstr "显示或隐藏密码字符"
+
+msgctxt "password|extended_tip|togglebt3"
+msgid "Show or hide password characters"
+msgstr "显示或隐藏密码字符"
+
+msgctxt "password|extended_tip|togglebt4"
+msgid "Show or hide password characters"
+msgstr "显示或隐藏密码字符"
+
+msgctxt "password|label1"
+msgid "Password"
+msgstr "密码"
+
+msgctxt "password|label2"
+msgid "Second Password"
+msgstr "密码确认"
+
+msgctxt "password|onlyascii"
+msgid "Only Unicode 'Basic Latin' characters can be entered"
+msgstr "只能输入 Unicode 的「基本拉丁字母」"
+
+msgctxt "password|onlyascii|tooltip_text"
+msgid ""
+"Characters in the Unicode 'Basic Latin' block (also known as ASCII) "
+"including the letters A-Z, a-z, numbers 0-9 and the most common punctuation "
+"marks."
+msgstr ""
+"Unicode 的「基本拉丁字母」区块 (又称 ASCII 字符) 中包含的字符有英文字母 A-Z、"
+"a-z、数字 0-9 和最常用的英文半角标点符号。"
+
+msgctxt "password|pass1ed-atkobject"
+msgid "Password"
+msgstr "密码"
+
+msgctxt "password|pass1ft"
+msgid "Password:"
+msgstr "密码:"
+
+msgctxt "password|pass2ft"
+msgid "Password:"
+msgstr "密码:"
+
+msgctxt "password|togglebt1-atkobject"
+msgid "Show characters"
+msgstr "显示字符"
+
+msgctxt "password|userft"
+msgid "User:"
+msgstr "用户:"
+
+msgctxt "printeroptionsdialog|PrinterOptionsDialog"
+msgid "Printer Options"
+msgstr "打印机选项"
+
+msgctxt "propertycategoryrow|label"
+msgid "Property category name"
+msgstr "属性类别名"
+
+msgctxt "propertychip|remove"
+msgid "Reset this property to inherit from parent style"
+msgstr "将此属性重置为从上一级样式继承"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Save Document?"
+msgstr "保存文档？"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Save changes to document “$(DOC)” before closing?"
+msgstr "是否在关闭前保存对文档「$(DOC)」的更改？"
+
+msgctxt "querysavedialog|QuerySaveDialog"
+msgid "Your changes will be lost if you don’t save them."
+msgstr "若不保存，您的更改将会丢失。"
+
+msgctxt "querysavedialog|discard"
+msgid "Do_n’t Save"
+msgstr "不保存(_N)"
+
+msgctxt "querysavedialog|save"
+msgid "_Save"
+msgstr "保存(_S)"
+
+msgctxt "safemodequerydialog|SafeModeQueryDialog"
+msgid "Enter Troubleshoot Mode"
+msgstr "进入故障排查模式"
+
+msgctxt "safemodequerydialog|label"
+msgid ""
+"Are you sure you want to restart %PRODUCTNAME and enter troubleshoot mode?"
+msgstr "您确定要重新启动 %PRODUCTNAME 并进入故障排查模式吗？"
+
+msgctxt "safemodequerydialog|restart"
+msgid "_Restart"
+msgstr "重新启动(_R)"
+
+msgctxt "saveastemplatedlg|SaveAsTemplateDialog"
+msgid "Save As Template"
+msgstr "保存为模板"
+
+msgctxt "saveastemplatedlg|categorylist"
+msgid "None"
+msgstr "无"
+
+msgctxt "saveastemplatedlg|create_label"
+msgid "Enter Template _Name:"
+msgstr "请输入模板名称(_N):"
+
+msgctxt "saveastemplatedlg|create_label"
+msgid "Enter a name for the template."
+msgstr "输入模板的名称。"
+
+msgctxt "saveastemplatedlg|defaultcb"
+msgid "_Set as default template"
+msgstr "设置为默认模板(_S)"
+
+msgctxt "saveastemplatedlg|extended_tip|SaveAsTemplateDialog"
+msgid "Saves the current document as a template."
+msgstr "将当前文档另存为模板。"
+
+msgctxt "saveastemplatedlg|extended_tip|categorylb"
+msgid "Select a category in which to save the new template."
+msgstr "选择要将新模版保存到哪个类别。"
+
+msgctxt "saveastemplatedlg|extended_tip|defaultcb"
+msgid "The new template will be used as the default template."
+msgstr "新模版将用作默认模版。"
+
+msgctxt "saveastemplatedlg|extended_tip|name_entry"
+msgid "Enter a name for the template."
+msgstr "输入模板的名称。"
+
+msgctxt "saveastemplatedlg|select_label"
+msgid "Save template in selected category."
+msgstr "将模板保存在所选类别中。"
+
+msgctxt "saveastemplatedlg|select_label"
+msgid "Select Template _Category:"
+msgstr "请选择模板类别(_C):"
+
+msgctxt "searchdialog|SearchDialog"
+msgid "Find on this Page"
+msgstr "在本页面中查找"
+
+msgctxt "searchdialog|backwards"
+msgid "Bac_kwards"
+msgstr "反向查找(_K)"
+
+msgctxt "searchdialog|label1"
+msgid "_Search for:"
+msgstr "搜索内容(_S):"
+
+msgctxt "searchdialog|matchcase"
+msgid "Ma_tch case"
+msgstr "区分大小写(_T)"
+
+msgctxt "searchdialog|search"
+msgid "_Find"
+msgstr "查找(_F)"
+
+msgctxt "searchdialog|wholewords"
+msgid "Whole wor_ds only"
+msgstr "全字匹配(_D)"
+
+msgctxt "searchdialog|wrap"
+msgid "Wrap _around"
+msgstr "环绕(_A)"
+
+msgctxt "securityinfopage|extended_tip|SecurityInfoPage"
+msgid "Sets password options for the current document."
+msgstr "为当前文档设置密码选项。"
+
+msgctxt "securityinfopage|extended_tip|protect"
+msgid ""
+"Protects the change recording state with a password. If change recording is "
+"protected for the current document, the button is named Unprotect. Click "
+"Unprotect and type the correct password to disable the protection."
+msgstr ""
+"用密码来保护记录更改状态。如果当前文档中的记录更改已经被保护，则该按钮会显示"
+"为「取消保护Unprotect」。点击「取消保护」然后输入密码以禁用保护。"
+
+msgctxt "securityinfopage|extended_tip|readonly"
+msgid "Select to allow this document to be opened in read-only mode only."
+msgstr "选择允许此文档仅以只读模式打开。"
+
+msgctxt "securityinfopage|extended_tip|recordchanges"
+msgid ""
+"Select to enable recording changes. This is the same as Edit - Track Changes "
+"- Record."
+msgstr "选择以启用修订记录模式。这与「编辑 - 追踪修订 - 记录」的作用相同。"
+
+msgctxt "securityinfopage|extended_tip|unprotect"
+msgid ""
+"Protects the change recording state with a password. If change recording is "
+"protected for the current document, the button is named Unprotect. Click "
+"Unprotect and type the correct password to disable the protection."
+msgstr ""
+"用密码来保护记录更改状态。如果当前文档中的记录更改已经被保护，则该按钮会显示"
+"为「取消保护Unprotect」。点击「取消保护」然后输入密码以禁用保护。"
+
+msgctxt "securityinfopage|label47"
+msgid "File Sharing Options"
+msgstr "文件共享选项"
+
+msgctxt "securityinfopage|protect"
+msgid "Protect..."
+msgstr "保护..."
+
+msgctxt "securityinfopage|readonly"
+msgid "_Open file read-only"
+msgstr "只读方式打开文件(_O)"
+
+msgctxt "securityinfopage|recordchanges"
+msgid "Record _changes"
+msgstr "记录更改(_C)"
+
+msgctxt "securityinfopage|unprotect"
+msgid "_Unprotect..."
+msgstr "取消保护(_U)..."
+
+msgctxt "startcenter|all_recent_label"
+msgid "Recent Files List"
+msgstr "最近的文件"
+
+msgctxt "startcenter|althelplabel"
+msgid "He_lp"
+msgstr "帮助(_L)"
+
+msgctxt "startcenter|calc_all"
+msgid "_Calc Spreadsheet"
+msgstr "_Calc 电子表格"
+
+msgctxt "startcenter|clear_all"
+msgid "Clear Recent Documents"
+msgstr "清除最近文档历史"
+
+msgctxt "startcenter|clear_unavailable"
+msgid "Clear Unavailable Files"
+msgstr "清除无法访问的文件"
+
+msgctxt "startcenter|create_label"
+msgid "Create:"
+msgstr "新建:"
+
+msgctxt "startcenter|database_all"
+msgid "_Base Database"
+msgstr "_Base 数据库"
+
+msgctxt "startcenter|donatelink"
+msgid "Click here to donate"
+msgstr "点击此处捐赠"
+
+msgctxt "startcenter|donatetext"
+msgid "Please support the community that makes it!"
+msgstr "请支持开发它的社区！"
+
+msgctxt "startcenter|donatetitle"
+msgid "%PRODUCTNAME is free software."
+msgstr "%PRODUCTNAME 是自由软件。"
+
+msgctxt "startcenter|draw_all"
+msgid "_Draw Drawing"
+msgstr "_Draw 绘图"
+
+msgctxt "startcenter|extensions"
+msgid "E_xtensions"
+msgstr "扩展(_X)"
+
+msgctxt "startcenter|filter_calc"
+msgid "Spreadsheets"
+msgstr "电子表格"
+
+msgctxt "startcenter|filter_draw"
+msgid "Drawings"
+msgstr "绘图"
+
+msgctxt "startcenter|filter_impress"
+msgid "Presentations"
+msgstr "演示文稿"
+
+msgctxt "startcenter|filter_label"
+msgid "Filter:"
+msgstr "筛选:"
+
+msgctxt "startcenter|filter_none"
+msgid "All Documents"
+msgstr "全部文档"
+
+msgctxt "startcenter|filter_writer"
+msgid "Text Documents"
+msgstr "文本文档"
+
+msgctxt "startcenter|impress_all"
+msgid "_Impress Presentation"
+msgstr "_Impress 演示文稿"
+
+msgctxt "startcenter|label1"
+msgid "Application"
+msgstr "应用程序"
+
+msgctxt "startcenter|local_view_label"
+msgid "Templates List"
+msgstr "模板列表"
+
+msgctxt "startcenter|math_all"
+msgid "_Math Formula"
+msgstr "_Math 公式"
+
+msgctxt "startcenter|mbActions|tool_tip"
+msgid "Actions"
+msgstr "操作"
+
+msgctxt "startcenter|open_all"
+msgid "_Open File"
+msgstr "打开文件(_O)"
+
+msgctxt "startcenter|open_recent"
+msgid "_Recent Documents"
+msgstr "最近的文档(_R)"
+
+msgctxt "startcenter|open_remote"
+msgid "Remote File_s"
+msgstr "远程文件(_S)"
+
+msgctxt "startcenter|templates_all"
+msgid "T_emplates"
+msgstr "模板(_E)"
+
+msgctxt "startcenter|writer_all"
+msgid "_Writer Document"
+msgstr "_Writer 文本文档"
+
+msgctxt "stock"
+msgid "_Add"
+msgstr "添加(_A)"
+
+msgctxt "stock"
+msgid "_Apply"
+msgstr "应用(_A)"
+
+msgctxt "stock"
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+msgctxt "stock"
+msgid "_Close"
+msgstr "关闭(_C)"
+
+msgctxt "stock"
+msgid "_Delete"
+msgstr "删除(_D)"
+
+msgctxt "stock"
+msgid "_Edit"
+msgstr "编辑(_E)"
+
+msgctxt "stock"
+msgid "_Help"
+msgstr "帮助(_H)"
+
+msgctxt "stock"
+msgid "_New"
+msgstr "新建(_N)"
+
+msgctxt "stock"
+msgid "_No"
+msgstr "否(_N)"
+
+msgctxt "stock"
+msgid "_OK"
+msgstr "确定(_O)"
+
+msgctxt "stock"
+msgid "_Remove"
+msgstr "移除(_R)"
+
+msgctxt "stock"
+msgid "_Reset"
+msgstr "重置(_R)"
+
+msgctxt "stock"
+msgid "_Yes"
+msgstr "是(_Y)"
+
+msgctxt "stylecontextmenu|delete"
+msgid "Delete..."
+msgstr "删除..."
+
+msgctxt "stylecontextmenu|edit"
+msgid "Edit Style..."
+msgstr "编辑样式..."
+
+msgctxt "stylecontextmenu|hide"
+msgid "Hide"
+msgstr "隐藏"
+
+msgctxt "stylecontextmenu|new"
+msgid "New..."
+msgstr "新建..."
+
+msgctxt "stylecontextmenu|show"
+msgid "Show"
+msgstr "显示"
+
+msgctxt "tabbar|customization"
+msgid "Customization"
+msgstr "自定义"
+
+msgctxt "tabbar|hidesidebar"
+msgid "Close Sidebar"
+msgstr "关闭侧边栏"
+
+msgctxt "tabbar|locktaskpanel"
+msgid "Dock"
+msgstr "停靠"
+
+msgctxt "tabbar|menubutton|tool_tip"
+msgid "Sidebar Settings"
+msgstr "侧边栏设置"
+
+msgctxt "tabbar|unlocktaskpanel"
+msgid "Undock"
+msgstr "取消停靠"
+
+msgctxt "templatecategorydlg|TemplatesCategoryDialog"
+msgid "Select Category"
+msgstr "选择类别"
+
+msgctxt "templatecategorydlg|create_label"
+msgid "or Create a New Category"
+msgstr "或者创建新的类别"
+
+msgctxt "templatecategorydlg|select_label"
+msgid "Select from Existing Category"
+msgstr "从已有类别中选择"
+
+msgctxt "templatedlg|TemplateDialog"
+msgid "Templates"
+msgstr "模板"
+
+msgctxt "templatedlg|action_menu|label"
+msgid "_Manage"
+msgstr "管理(_M)"
+
+msgctxt "templatedlg|applist"
+msgid "All Applications"
+msgstr "所有程序"
+
+msgctxt "templatedlg|applist"
+msgid "Drawings"
+msgstr "绘图"
+
+msgctxt "templatedlg|applist"
+msgid "Presentations"
+msgstr "演示文稿"
+
+msgctxt "templatedlg|applist"
+msgid "Spreadsheets"
+msgstr "电子表格"
+
+msgctxt "templatedlg|applist"
+msgid "Text Documents"
+msgstr "文本文档"
+
+msgctxt "templatedlg|extended_tip|action_menu"
+msgid ""
+"Provides commands to create, rename and delete categories, reset default "
+"templates, and refresh the template manager."
+msgstr ""
+"提供各种命令用于创建、重命名和删除类别，重置默认模板，以及刷新模板管理器。"
+
+msgctxt "templatedlg|filter_application|tooltip_text"
+msgid "Filter by Application"
+msgstr "按照应用程序过滤"
+
+msgctxt "templatedlg|filter_folder|tooltip_text"
+msgid "Filter by Category"
+msgstr "按类别过滤"
+
+msgctxt "templatedlg|folderlist"
+msgid "All Categories"
+msgstr "所有类别"
+
+msgctxt "templatedlg|hidedialogcb"
+msgid "Show this dialog at startup"
+msgstr "应用程序启动时显示此对话框"
+
+msgctxt "templatedlg|label1"
+msgid "Filter"
+msgstr "筛选"
+
+msgctxt "templatedlg|list_view_btn|tooltip_text"
+msgid "List View"
+msgstr "列表预览"
+
+msgctxt "templatedlg|search_filter"
+msgid "Search..."
+msgstr "搜索..."
+
+msgctxt "templatedlg|search_filter|tooltip_text"
+msgid "Search"
+msgstr "搜索"
+
+msgctxt "templatedlg|thumbnail_view_btn|tooltip_text"
+msgid "Thumbnail View"
+msgstr "缩略图预览"
+
+msgctxt "templatedlg|thumbnailviewlabel"
+msgid "Template List"
+msgstr "模板列表"
+
+msgctxt "templatedlg|treeviewcolumn1"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "templatedlg|treeviewcolumn2"
+msgid "Category"
+msgstr "类别"
+
+msgctxt "templatedlg|treeviewcolumn3"
+msgid "Application"
+msgstr "应用程序"
+
+msgctxt "templatedlg|treeviewcolumn4"
+msgid "Modified"
+msgstr "修改于"
+
+msgctxt "templatedlg|treeviewcolumn5"
+msgid "Size"
+msgstr "大小"
+
+msgctxt "templatepanel|STR_STYLE_ELEMTLIST"
+msgid "Style List"
+msgstr "样式列表"
+
+msgctxt "templatepanel|STR_STYLE_FILL_FORMAT_MODE"
+msgid "Fill Format Mode"
+msgstr "填充格式模式"
+
+msgctxt "templatepanel|STR_STYLE_FILTERS_MENU_LABEL"
+msgid "Filter"
+msgstr "筛选"
+
+msgctxt "templatepanel|STR_STYLE_FILTERS_MENU_TOOLTIP"
+msgid "Style Filters"
+msgstr "样式筛选器"
+
+msgctxt "templatepanel|STR_STYLE_NEW_STYLE_ACTION"
+msgid "Styles actions"
+msgstr "样式操作"
+
+msgctxt "templatepanel|STR_STYLE_NEW_STYLE_FROM_SELECTION"
+msgid "New Style from Selection"
+msgstr "根据选中内容新建样式"
+
+msgctxt "templatepanel|STR_STYLE_UPDATE_STYLE"
+msgid "Update Style"
+msgstr "更新样式"
+
+msgctxt "templatepanel|accessible_name|new"
+msgid "New Style from Selection"
+msgstr "根据选中内容新建样式"
+
+msgctxt "templatepanel|accessible_name|newmenu"
+msgid "Styles actions"
+msgstr "样式操作"
+
+msgctxt "templatepanel|accessible_name|stylefiltersmenutoolbutton"
+msgid "Style Filters"
+msgstr "样式筛选器"
+
+msgctxt "templatepanel|accessible_name|update"
+msgid "Update Style"
+msgstr "更新样式"
+
+msgctxt "templatepanel|accessible_name|watercan"
+msgid "Fill Format Mode"
+msgstr "填充格式模式"
+
+msgctxt "templatepanel|extended_tip|hierarchical"
+msgid "Display the style list in hierarchical formatting. "
+msgstr "将样式列表显示为等级式结构。 "
+
+msgctxt "templatepanel|extended_tip|showpreview"
+msgid "Display the style names as examples of their formatting. "
+msgstr "显示样式名称作为其格式的范例。 "
+
+msgctxt "templatepanel|extended_tip|spotlightstyles"
+msgid ""
+"Displays a color and a unique number code for each applied paragraph or "
+"character style in the document. "
+msgstr ""
+"对于文档中应用的每个段落样式或字符样式，显示一种颜色和一个特有的数字编码。 "
+
+msgctxt "templatepanel|extended_tip|watercan"
+msgid ""
+"Applies the selected style to the object or text that you select in the "
+"document. "
+msgstr "将所选样式应用于您在文档中选中的对象或文本。 "
+
+msgctxt "versioncommentdialog|VersionCommentDialog"
+msgid "Insert Version Comment"
+msgstr "插入版本注释"
+
+msgctxt "versioncommentdialog|author"
+msgid "Saved by: "
+msgstr "保存者: "
+
+msgctxt "versioncommentdialog|extended_tip|VersionCommentDialog"
+msgid ""
+"Enter a comment here when you are saving a new version. If you clicked Show "
+"to open this dialog, you cannot edit the comment."
+msgstr ""
+"当保存新版本时，在此处输入注释。如果点击「显示」打开此对话框，则无法编辑注"
+"释。"
+
+msgctxt "versioncommentdialog|timestamp"
+msgid "Date and time: "
+msgstr "日期与时间: "
+
+msgctxt "versionscmis|comments"
+msgid "Comments"
+msgstr "注释"
+
+msgctxt "versionscmis|compare"
+msgid "_Compare"
+msgstr "比较(_C)"
+
+msgctxt "versionscmis|datetime"
+msgid "Date and time"
+msgstr "日期与时间"
+
+msgctxt "versionscmis|label2"
+msgid "Existing Versions"
+msgstr "现有的版本"
+
+msgctxt "versionscmis|open"
+msgid "_Open"
+msgstr "打开(_O)"
+
+msgctxt "versionscmis|savedby"
+msgid "Saved by"
+msgstr "保存者"
+
+msgctxt "versionscmis|show"
+msgid "_Show..."
+msgstr "显示(_S)..."
+
+msgctxt "versionsofdialog|always"
+msgid "_Always save a new version on closing"
+msgstr "关闭时总是保存为新版本(_A)"
+
+msgctxt "versionsofdialog|cmis"
+msgid "CMIS"
+msgstr "CMIS"
+
+msgctxt "versionsofdialog|comments"
+msgid "Comments"
+msgstr "注释"
+
+msgctxt "versionsofdialog|compare"
+msgid "_Compare"
+msgstr "比较(_C)"
+
+msgctxt "versionsofdialog|datetime"
+msgid "Date and time"
+msgstr "日期与时间"
+
+msgctxt "versionsofdialog|extended_tip|VersionsOfDialog"
+msgid ""
+"Saves and organizes multiple versions of the current document in the same "
+"file. You can also open, delete and compare previous versions."
+msgstr ""
+"在同一个文件中，保存并管理当前文档的多个版本。还可以打开、删除和比较以前的版"
+"本。"
+
+msgctxt "versionsofdialog|extended_tip|always"
+msgid ""
+"If you have made changes to your document then a new version is "
+"automatically saved when you close the document."
+msgstr "如果您对文档进行了修改，当关闭文档时会自动保存新版本。"
+
+msgctxt "versionsofdialog|extended_tip|compare"
+msgid "Compare the changes that were made in each version."
+msgstr "比较在各个版本中所做的修改。"
+
+msgctxt "versionsofdialog|extended_tip|delete"
+msgid "Deletes the selected version."
+msgstr "删除所选版本。"
+
+msgctxt "versionsofdialog|extended_tip|open"
+msgid "Opens the selected version in a read-only window."
+msgstr "在「只读」窗口中打开所选版本。"
+
+msgctxt "versionsofdialog|extended_tip|save"
+msgid ""
+"Saves the current state of the document as a new version. If you want, you "
+"can also enter comments in the Insert Version Comment dialog before you save "
+"the new version."
+msgstr ""
+"将文档的当前状态另存为新版本。如果需要，保存新版本之前，还可以在「插入版本注"
+"释」对话框中输入注释。"
+
+msgctxt "versionsofdialog|extended_tip|show"
+msgid "Displays the entire comment for the selected version."
+msgstr "显示所选版本的全部注释。"
+
+msgctxt "versionsofdialog|extended_tip|versions"
+msgid ""
+"Lists the existing versions of the current document, the date and the time "
+"they were created, the author and the associated comments."
+msgstr ""
+"列出当前文档的现有版本，以及这些版本的创建日期、时间、作者和相关的注释。"
+
+msgctxt "versionsofdialog|label1"
+msgid "New Versions"
+msgstr "新版本"
+
+msgctxt "versionsofdialog|label2"
+msgid "Existing Versions"
+msgstr "现有的版本"
+
+msgctxt "versionsofdialog|open"
+msgid "_Open"
+msgstr "打开(_O)"
+
+msgctxt "versionsofdialog|save"
+msgid "Save _New Version"
+msgstr "保存新版本(_N)"
+
+msgctxt "versionsofdialog|savedby"
+msgid "Saved by"
+msgstr "保存者:"
+
+msgctxt "versionsofdialog|show"
+msgid "_Show..."
+msgstr "显示(_S)..."
