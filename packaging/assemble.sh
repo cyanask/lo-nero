@@ -11,6 +11,9 @@ root=$(cd "$(dirname "$0")/.." && pwd -P)
 base=$(cd "$1" && pwd -P)/LibreOffice.app
 lang=$(cd "$2" && pwd -P)/'LibreOffice Language Pack.app/Contents/Resources/tarball.tar.bz2'
 sal=$3
+recent=$(dirname "$sal")/libNeroRecent.dylib
+[[ -f "$recent" && "$(lipo -archs "$recent")" == arm64 ]] || exit 2
+codesign --verify --strict "$recent"
 [[ -f "$lang" && -f "$sal" && ! -e "$4" && ! -L "$4" ]] || exit 2
 command -v msgfmt >/dev/null
 codesign --verify --strict --deep "$base"
@@ -32,6 +35,9 @@ tar -xjf "$lang" -C "$app" --no-same-owner
 ditto --norsrc --noextattr --noacl "$root/overlay" "$r"
 install -m 755 "$sal" "$c/Frameworks/libuno_sal.dylib.3"
 install -m 644 "$root/branding/main.icns" "$r/main.icns"
+install -m 755 "$recent" "$c/Frameworks/libNeroRecent.dylib"
+bash "$root/packaging/recent-services.sh" "$r/services/services.rdb" "$r/services/compact.new" '$LO_LIB_DIR/libNeroRecent.dylib'
+mv "$r/services/compact.new" "$r/services/services.rdb"
 msgfmt --check-format "$root/i18n/sfx.zh-CN.po" -o "$r/resource/zh_CN/LC_MESSAGES/sfx.mo"
 # Reuse the native compact UI metrics without changing document locales.
 ln -s zh_CN "$r/resource/en_GB"

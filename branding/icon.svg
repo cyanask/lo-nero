@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>L.O.- Nero</title>
+  <defs>
+    <linearGradient id="porcelain" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".7" stop-color="#fdfdfd"/><stop offset="1" stop-color="#f7f7f8"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2=".18" y2="1">
+      <stop stop-color="#242427"/><stop offset=".36" stop-color="#111113"/><stop offset="1" stop-color="#08080a"/>
+    </linearGradient>
+  </defs>
+  <path d="M512 96H602C716 96 777 96 836 135C871 158 898 192 913 235C928 277 928 328 928 422V602C928 716 928 777 889 836C866 871 832 898 789 913C747 928 696 928 602 928H422C308 928 247 928 188 889C153 866 126 832 111 789C96 747 96 696 96 602V422C96 308 96 247 135 188C158 153 192 126 235 111C277 96 328 96 422 96Z" fill="url(#porcelain)" stroke="#111114" stroke-opacity=".1" stroke-width="4"/>
+  <g>
+    <rect x="238" y="463" width="105" height="245" rx="19" fill="url(#ink)"/>
+    <rect x="379" y="325" width="105" height="383" rx="19" fill="url(#ink)"/>
+    <rect x="520" y="392" width="105" height="316" rx="19" fill="url(#ink)"/>
+    <rect x="661" y="240" width="105" height="468" rx="19" fill="url(#ink)"/>
+    <path d="M210 666L432 467 564 562 802 339" fill="none" stroke="#fdfdfd" stroke-width="39" stroke-linejoin="round"/>
+  </g>
+</svg>

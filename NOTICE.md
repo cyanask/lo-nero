@@ -1,10 +1,11 @@
 # L.O.- Nero · Independent macOS distribution
 
-Modified by cyanask on 2026-12-13. Based on LibreOffice 26.8.0.3. Copyright © 2000–2026 LibreOffice contributors. LibreOffice and the LibreOffice marks belong to The Document Foundation. This project is independent of The Document Foundation. No endorsement, affiliation or trademark license is implied.
+Modified by cyanask on 2026-12-13. Icon, wordmark and the Start Center list revised on 2026-12-26. Based on LibreOffice 26.8.0.3. Copyright © 2000–2026 LibreOffice contributors. LibreOffice and the LibreOffice marks belong to The Document Foundation. This project is independent of The Document Foundation. No endorsement, affiliation or trademark license is implied.
 
 ## Changes from the upstream product
 
 - Two SAL C++ files adapt macOS resource lookup and read buffering for small cached icons. The original file headers are retained. The full edited versions and the exact changes are in src/sal and patches.
+- The local Start Center component (src/startcenter/recentlist.cxx) delegates to the original LibreOffice BackingComp and adapts only the recent-document view using the corresponding LibreOffice headers. It is distributed under MPL 2.0. Templates and file-opening behavior remain native.
 - A custom application identity, an independent configuration directory, a Chinese compact interface, toolbars and a white and black app icon. The personal settings and documents of the packager are not part of this distribution.
 - Modified installation resources include the files in overlay, the Sfx Chinese catalog, localized aliases, UI font preferences, the startup and vendor configuration, Finder identifiers and application signing. The Launch Services environment keeps Python from writing bytecode into the application. The splash screen and crash dumps are turned off in this build. The archive is ad hoc signed and has not been notarized by Apple.
 - The distribution includes LibreOffice’s upstream LICENSE, LICENSE.html, NOTICE and CREDITS.fodt under Contents/Resources. Open the app’s license information to read the upstream licenses. The source repository also carries the upstream LICENSE and NOTICE in the upstream folder.

@@ -2,7 +2,7 @@
 <!-- Generated with glade 3.40.0 -->
 <interface domain="sfx">
   <requires lib="gtk+" version="3.24"/>
-  <object class="GtkImage" id="nero_guide"><property name="visible">True</property><property name="can-focus">False</property><property name="icon-name">res/jade/guide.png</property></object>
+  <object class="GtkImage" id="nero_guide"><property name="visible">True</property><property name="can-focus">False</property><property name="icon-name">res/jade/compact_guide.png</property></object>
   <object class="GtkImage" id="calc_all_image">
     <property name="visible">True</property>
     <property name="can-focus">False</property>
@@ -211,10 +211,10 @@
                     <property name="visible">True</property>
                     <property name="orientation">horizontal</property>
                     <property name="can-focus">False</property>
-                    <property name="margin-start">12</property>
+                    <property name="margin-start">14</property>
                     <property name="margin-end">9</property>
-                    <property name="margin-top">9</property>
-                    <property name="margin-bottom">10</property>
+                    <property name="margin-top">7</property>
+                    <property name="margin-bottom">8</property>
                     <property name="spacing">6</property>
                     <child>
                       <object class="GtkImage" id="nero_brand">
@@ -222,7 +222,7 @@
                         <property name="can-focus">False</property>
                         <property name="valign">center</property>
                         <property name="halign">start</property>
-                        <property name="icon-name">res/jade/wordmark.png</property>
+                        <property name="icon-name">res/jade/compact_wordmark.png</property>
                         <child internal-child="accessible"><object class="AtkObject" id="nero_brand-atkobject"><property name="AtkObject::accessible-name">L.O.- Nero</property></object></child>
                       </object>
                       <packing><property name="expand">True</property><property name="fill">True</property><property name="position">0</property></packing>

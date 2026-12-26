@@ -1,4 +1,4 @@
-L.O.- Nero   /   26.8.0.3-nero.1
+L.O.- Nero   /   26.8.0.3-nero.3
 简体中文 · macOS · Apple 芯片
 
 独立定制版，基于 LibreOffice 26.8.0.3。由 cyanask 分发，未经 Apple 公证，没有 Developer ID 签名。macOS 可能阻止打开。请先核对来源和 SHA-256。如果系统提示无法验证开发者，请勿降低系统安全设置。
@@ -10,7 +10,7 @@ L.O.- Nero   /   26.8.0.3-nero.1
 程序首次运行会创建独立的个人设置。不会导入其他版本的文档、账户或最近记录。首次打开办公文档时，可在访达的“打开方式”里选择 L.O.- Nero。安装包不主动更改默认打开方式。
 
 版本更新与源码
-https://github.com/cyanask/lo-nero/releases/tag/v26.8.0.3-nero.1
+本地安装包采用四柱折线图标和最近文档列表，定制源码见同目录下的 LO-Nero-26.8.0.3-nero.3-source.zip。公开版本及更新信息见项目主页。
 https://github.com/cyanask/lo-nero
 
 本版本由独立项目维护，未获 The Document Foundation 背书。程序包内的 Contents/Resources 目录保留了上游版权及许可文件。
